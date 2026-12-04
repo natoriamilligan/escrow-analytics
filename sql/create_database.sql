@@ -1,0 +1,1 @@
+CREATE DATABASE escrow_analytics;
