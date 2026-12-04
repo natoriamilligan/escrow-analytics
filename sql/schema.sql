@@ -1,7 +1,7 @@
 CREATE TABLE customers (
     customer_id INTEGER PRIMARY KEY,
     name VARCHAR(100),
-    type TEXT
+    role TEXT
 )
 
 CREATE TABLE escrow_officers (
@@ -18,7 +18,7 @@ CREATE TABLE lenders (
 CREATE TABLE agents (
     agent_id INTEGER PRIMARY KEY,
     name VARCHAR(100),
-    type TEXT
+    role TEXT
 )
 
 CREATE TABLE transactions (
@@ -59,4 +59,14 @@ CREATE TABLE transactions (
         REFERENCES escrow_officers(escrow_officer_id)
 )
 
+CREATE TABLE tasks (
+    task_id INTEGER PRIMARY KEY,
+    transaction_id INTEGER,
+    task_type VARCHAR(50),
+    creation_date DATE,
+    completion_date DATE
 
+    CONSTRAINT fk_transaction_id
+        FOREIGN KEY (transaction_id)
+        REFERENCES transactions(transaction_id)
+)
