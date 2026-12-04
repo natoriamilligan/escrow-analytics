@@ -70,3 +70,15 @@ CREATE TABLE tasks (
         FOREIGN KEY (transaction_id)
         REFERENCES transactions(transaction_id)
 )
+
+CREATE TABLE issues (
+    issue_id INTEGER PRIMARY KEY,
+    transaction_id INTEGER,
+    issue_type VARCHAR(50),
+    date_reported DATE,
+    resolved_date DATE
+
+    CONSTRAINT fk_transaction_id
+        FOREIGN KEY (transaction_id)
+        REFERENCES transactions(transaction_id)
+)
