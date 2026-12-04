@@ -1,0 +1,59 @@
+CREATE TABLE customers (
+    customer_id INTEGER PRIMARY KEY,
+    name VARCHAR(50),
+    type TEXT
+)
+
+CREATE TABLE escrow_officers (
+    escrow_officer_id INTEGER PRIMARY KEY,
+    name VARCHAR(50)
+)
+
+CREATE TABLE lenders (
+    lender_id INTEGER PRIMARY KEY,
+    name VARCHAR(100)
+)
+
+CREATE TABLE agents (
+    agent_id INTEGER PRIMARY KEY,
+    name VARCHAR(50),
+    type TEXT
+)
+
+CREATE TABLE transactions (
+    transaction_id INTEGER PRIMARY KEY,
+    buyer_id VARCHAR(50),
+    seller_id VARCHAR(50),
+    buyer_agent_id VARCHAR(50),
+    seller_agent_id VARCHAR(50),
+    lender_id VARCHAR(100),
+    escrow_officer_id VARCHAR(50),
+    sales_price DECIMAL(10, 2),
+    open_date DATE,
+    closing_date DATE,
+    status TEXT,
+
+  CONSTRAINT fk_buyer
+      FOREIGN KEY (buyer_id)
+      REFERENCES customers(customer_id),
+  
+  CONSTRAINT fk_seller
+      FOREIGN KEY (seller_id)
+      REFERENCES customers(customer_id),
+
+  CONSTRAINT fk_buyer_agent
+      FOREIGN KEY (buyer_agent_id)
+      REFERENCES agents(agent_id),
+
+  CONSTRAINT fk_seller_agent
+      FOREIGN KEY (seller_agent_id)
+      REFERENCES agents(agent_id),
+
+  CONSTRAINT fk_lender
+      FOREIGN KEY (lender_id)
+      REFERENCES lenders(lender_id),
+
+  CONSTRAINT fk_escrow_officer
+      FOREIGN KEY (escrow_officer_id)
+      REFERENCES escrow_officers(escrow_officer_id)
+)
