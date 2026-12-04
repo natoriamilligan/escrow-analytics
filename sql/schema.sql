@@ -33,27 +33,27 @@ CREATE TABLE transactions (
     closing_date DATE,
     status TEXT,
 
-  CONSTRAINT fk_buyer
-      FOREIGN KEY (buyer_id)
-      REFERENCES customers(customer_id),
+    CONSTRAINT fk_buyer
+        FOREIGN KEY (buyer_id)
+        REFERENCES customers(customer_id),
   
-  CONSTRAINT fk_seller
-      FOREIGN KEY (seller_id)
-      REFERENCES customers(customer_id),
+    CONSTRAINT fk_seller
+        FOREIGN KEY (seller_id)
+        REFERENCES customers(customer_id),
 
-  CONSTRAINT fk_buyer_agent
-      FOREIGN KEY (buyer_agent_id)
-      REFERENCES agents(agent_id),
+    CONSTRAINT fk_buyer_agent
+        FOREIGN KEY (buyer_agent_id)
+        REFERENCES agents(agent_id),
 
-  CONSTRAINT fk_seller_agent
-      FOREIGN KEY (seller_agent_id)
-      REFERENCES agents(agent_id),
+    CONSTRAINT fk_seller_agent
+        FOREIGN KEY (seller_agent_id)
+        REFERENCES agents(agent_id),
 
-  CONSTRAINT fk_lender
-      FOREIGN KEY (lender_id)
-      REFERENCES lenders(lender_id),
+    CONSTRAINT fk_lender
+        FOREIGN KEY (lender_id)
+        REFERENCES lenders(lender_id),
 
-  CONSTRAINT fk_escrow_officer
-      FOREIGN KEY (escrow_officer_id)
-      REFERENCES escrow_officers(escrow_officer_id)
+    CONSTRAINT fk_escrow_officer
+        FOREIGN KEY (escrow_officer_id)
+        REFERENCES escrow_officers(escrow_officer_id)
 )
