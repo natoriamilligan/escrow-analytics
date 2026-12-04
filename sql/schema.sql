@@ -1,12 +1,13 @@
 CREATE TABLE customers (
     customer_id INTEGER PRIMARY KEY,
-    name VARCHAR(50),
+    name VARCHAR(100),
     type TEXT
 )
 
 CREATE TABLE escrow_officers (
     escrow_officer_id INTEGER PRIMARY KEY,
-    name VARCHAR(50)
+    name VARCHAR(100)
+    branch VARCHAR(25)
 )
 
 CREATE TABLE lenders (
@@ -16,18 +17,18 @@ CREATE TABLE lenders (
 
 CREATE TABLE agents (
     agent_id INTEGER PRIMARY KEY,
-    name VARCHAR(50),
+    name VARCHAR(100),
     type TEXT
 )
 
 CREATE TABLE transactions (
     transaction_id INTEGER PRIMARY KEY,
-    buyer_id VARCHAR(50),
-    seller_id VARCHAR(50),
-    buyer_agent_id VARCHAR(50),
-    seller_agent_id VARCHAR(50),
-    lender_id VARCHAR(100),
-    escrow_officer_id VARCHAR(50),
+    buyer_id INTEGER,
+    seller_id INTEGER,
+    buyer_agent_id INTEGER,
+    seller_agent_id INTEGER,
+    lender_id INTEGER,
+    escrow_officer_id INTEGER,
     sales_price DECIMAL(10, 2),
     open_date DATE,
     closing_date DATE,
@@ -57,3 +58,5 @@ CREATE TABLE transactions (
         FOREIGN KEY (escrow_officer_id)
         REFERENCES escrow_officers(escrow_officer_id)
 )
+
+
