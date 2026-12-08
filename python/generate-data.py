@@ -5,7 +5,8 @@ from datetime import datetime, timedelta
 
 fake = Faker()
 
-NUM_CUSTOMERS = 500
+NUM_BUYERS = 250
+NUM_SELLERS = 250
 NUM_ESCROW_OFFICERS = 30
 NUM_LENDERS = 10
 NUM_AGENTS = 60
@@ -118,3 +119,36 @@ for i in range(1, NUM_AGENTS + 1):
     })
 
 agents_df = pd.DataFrame(agents)
+
+# Generate Transactions
+
+transactions = []
+
+for i in range(1, NUM_TRANSACTIONS + 1):
+
+    contract_date = fake.date_between(
+        start_date="-2y",
+        end_date="-6m"
+    )
+
+    closing_days = random.randint(15, 60)
+
+    closing_date = (contract_date + timedelta(days=closing_days))
+
+    status = random.choice(transaction_status)
+
+    transactions.append({
+        "transaction_id": i,
+        "buyer_id": random.randint(1, NUM_BUYERS),
+        "seller_id": random.randint(1, NUM_SELLERS),
+        "escrow_officer_id": random.randint(1, NUM_ESCROW_OFFICERS),
+        "transaction_type": random.choice(transaction_types),
+        "property_value": random.randint(150000, 900000),
+        "loan_amount": random.randint(100000, 700000),
+        "transaction_fee": random.randint(1500, 6000),
+        "contract_date": contract_date,
+        "closing_date": closing_date,
+        "status": status
+    })
+
+transactions_df = pd.DataFrame(transactions)
