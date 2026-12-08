@@ -48,11 +48,14 @@ transaction_status = [
 
 task_types = [
     "Title Search",
-    "Document Preparation",
-    "Verify Funds",
+    "Balance With Lender",
+    "Review Tax Cert",
+    "Review Commitment",
     "Order Payoff",
-    "Closing Package",
-    "Final Review"
+    "Receive Closing Package",
+    "Review Commitment",
+    "Review Survey",
+    "Confirm Closing"
 ]
 
 issue_types = [
@@ -167,3 +170,18 @@ for i in range(1, NUM_TRANSACTIONS + 1):
     })
 
 transactions_df = pd.DataFrame(transactions)
+
+# Generate Tasks
+
+tasks = []
+
+for i in range(1, NUM_TASKS + 1):
+
+    tasks.append({
+        "task_id": i,
+        "transaction_id":random.randint(1, NUM_TRANSACTIONS),
+        "task_type": random.choice(task_types),
+        "status": random.choice(["Complete", "Pending"])
+    })
+
+tasks_df = pd.DataFrame(tasks)
