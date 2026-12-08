@@ -17,8 +17,7 @@ CREATE TABLE lenders (
 
 CREATE TABLE agents (
     agent_id INTEGER PRIMARY KEY,
-    name VARCHAR(100),
-    role TEXT
+    name VARCHAR(100)
 )
 
 CREATE TABLE transactions (
