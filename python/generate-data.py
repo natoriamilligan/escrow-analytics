@@ -179,9 +179,34 @@ for i in range(1, NUM_TASKS + 1):
 
     tasks.append({
         "task_id": i,
-        "transaction_id":random.randint(1, NUM_TRANSACTIONS),
+        "transaction_id": random.randint(1, NUM_TRANSACTIONS),
         "task_type": random.choice(task_types),
         "status": random.choice(["Complete", "Pending"])
     })
 
 tasks_df = pd.DataFrame(tasks)
+
+# Generate Issues
+
+issues = []
+
+for i in range(1, NUM_ISSUES + 1):
+
+    reported = fake.date_between(
+        start_date="-2y",
+        end_date="today"
+    )
+
+    resolved = (reported + timedelta(days=random.randint(1,10)))
+
+    issues.append({
+        "issue_id": i,
+        "transaction_id": random.randint(1, NUM_TRANSACTIONS),
+        "issue_type": random.choice(issue_types),
+        "severity": random.choice(severity_levels),
+        "date_reported": reported,
+        "resolved_date": resolved
+    })
+
+
+issues_df = pd.DataFrame(issues)
