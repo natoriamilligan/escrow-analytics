@@ -1,7 +1,11 @@
-CREATE TABLE customers (
-    customer_id INTEGER PRIMARY KEY,
-    name VARCHAR(100),
-    role TEXT
+CREATE TABLE buyers (
+    buyer_id INTEGER PRIMARY KEY,
+    name VARCHAR(100)
+)
+
+    CREATE TABLE sellers (
+    seller_id INTEGER PRIMARY KEY,
+    name VARCHAR(100)
 )
 
 CREATE TABLE escrow_officers (
