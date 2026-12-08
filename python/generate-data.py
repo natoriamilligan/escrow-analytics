@@ -69,19 +69,31 @@ severity_levels = [
     "High"
 ]
 
-# Generate Customers
+# Generate Buyers
 
-customers = []
+buyers = []
 
-for i in range(1, NUM_CUSTOMERS + 1):
+for i in range(1, NUM_BUYERS + 1):
 
-    customers.append({
-        "customer_id": i,
-        "customer_name": fake.name(),
-        "role": random.choice(["Buyer", "Seller"])
+    buyers.append({
+        "buyer_id": i,
+        "name": fake.name()
     })
 
-customers_df = pd.DataFrame(customers)
+buyers_df = pd.DataFrame(buyers)
+
+# Generate Sellers
+
+sellers = []
+
+for i in range(1, NUM_SELLERS + 1):
+
+    sellers.append({
+        "seller_id": i,
+        "name": fake.name()
+    })
+
+sellers_df = pd.DataFrame(sellers)
 
 # Generate Escrow Officers
 
@@ -126,7 +138,7 @@ transactions = []
 
 for i in range(1, NUM_TRANSACTIONS + 1):
 
-    contract_date = fake.date_between(
+    open_date = fake.date_between(
         start_date="-2y",
         end_date="-6m"
     )
@@ -141,12 +153,15 @@ for i in range(1, NUM_TRANSACTIONS + 1):
         "transaction_id": i,
         "buyer_id": random.randint(1, NUM_BUYERS),
         "seller_id": random.randint(1, NUM_SELLERS),
+        "buyer_agent_id": random.randint(1, NUM_AGENTS),
+        "seller_agent_id": random.randint(1, NUM_AGENTS),
+        "lender_id": random.randint(1, NUM_LENDERS),
         "escrow_officer_id": random.randint(1, NUM_ESCROW_OFFICERS),
         "transaction_type": random.choice(transaction_types),
-        "property_value": random.randint(150000, 900000),
+        "sales_price": random.randint(150000, 900000),
         "loan_amount": random.randint(100000, 700000),
         "transaction_fee": random.randint(1500, 6000),
-        "contract_date": contract_date,
+        "open_date": open_date,
         "closing_date": closing_date,
         "status": status
     })
