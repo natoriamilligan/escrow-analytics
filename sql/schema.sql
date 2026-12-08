@@ -32,19 +32,21 @@ CREATE TABLE transactions (
     seller_agent_id INTEGER,
     lender_id INTEGER,
     escrow_officer_id INTEGER,
+    transaction_type VARCHAR(50)
     sales_price INTEGER,
     loan_amount INTEGER,
+    transaction_fee INTEGER,
     open_date DATE,
     closing_date DATE,
-    status TEXT,
+    status VARCHAR(50),
 
     CONSTRAINT fk_buyer
         FOREIGN KEY (buyer_id)
-        REFERENCES customers(customer_id),
+        REFERENCES buyers(buyer_id),
   
     CONSTRAINT fk_seller
         FOREIGN KEY (seller_id)
-        REFERENCES customers(customer_id),
+        REFERENCES sellers(seller_id),
 
     CONSTRAINT fk_buyer_agent
         FOREIGN KEY (buyer_agent_id)
