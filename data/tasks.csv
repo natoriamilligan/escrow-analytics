@@ -1,0 +1,3001 @@
+task_id,transaction_id,task_type,status
+1,793,Title Search,Complete
+2,372,Review Commitment,Complete
+3,51,Review Commitment,Complete
+4,226,Review Commitment,Pending
+5,65,Review Tax Cert,Complete
+6,147,Confirm Closing,Complete
+7,331,Receive Closing Package,Pending
+8,517,Review Commitment,Pending
+9,203,Confirm Closing,Pending
+10,798,Order Payoff,Complete
+11,975,Title Search,Pending
+12,637,Review Tax Cert,Complete
+13,140,Title Search,Complete
+14,109,Review Survey,Pending
+15,163,Review Tax Cert,Complete
+16,437,Confirm Closing,Pending
+17,633,Review Commitment,Pending
+18,757,Review Survey,Complete
+19,803,Balance With Lender,Pending
+20,855,Order Payoff,Pending
+21,359,Title Search,Pending
+22,989,Receive Closing Package,Complete
+23,334,Review Survey,Pending
+24,767,Review Survey,Pending
+25,322,Review Commitment,Complete
+26,124,Balance With Lender,Pending
+27,782,Review Survey,Complete
+28,48,Review Commitment,Pending
+29,212,Receive Closing Package,Pending
+30,757,Order Payoff,Complete
+31,958,Review Survey,Pending
+32,94,Review Tax Cert,Pending
+33,494,Review Survey,Pending
+34,43,Confirm Closing,Complete
+35,807,Receive Closing Package,Complete
+36,522,Confirm Closing,Pending
+37,227,Balance With Lender,Pending
+38,462,Receive Closing Package,Pending
+39,54,Receive Closing Package,Pending
+40,847,Review Commitment,Complete
+41,391,Order Payoff,Complete
+42,970,Order Payoff,Pending
+43,147,Review Commitment,Pending
+44,431,Review Survey,Pending
+45,565,Confirm Closing,Complete
+46,231,Confirm Closing,Complete
+47,537,Review Survey,Pending
+48,281,Balance With Lender,Complete
+49,176,Confirm Closing,Complete
+50,320,Confirm Closing,Pending
+51,686,Confirm Closing,Complete
+52,76,Review Tax Cert,Complete
+53,957,Balance With Lender,Pending
+54,300,Receive Closing Package,Complete
+55,815,Receive Closing Package,Complete
+56,717,Order Payoff,Pending
+57,524,Balance With Lender,Pending
+58,126,Review Commitment,Pending
+59,277,Title Search,Complete
+60,583,Title Search,Complete
+61,764,Review Survey,Complete
+62,862,Review Commitment,Complete
+63,45,Confirm Closing,Complete
+64,195,Receive Closing Package,Complete
+65,658,Confirm Closing,Pending
+66,95,Review Commitment,Complete
+67,11,Receive Closing Package,Pending
+68,951,Balance With Lender,Pending
+69,334,Confirm Closing,Complete
+70,115,Receive Closing Package,Pending
+71,994,Balance With Lender,Complete
+72,700,Title Search,Complete
+73,806,Order Payoff,Pending
+74,676,Receive Closing Package,Pending
+75,456,Order Payoff,Complete
+76,246,Receive Closing Package,Pending
+77,120,Review Tax Cert,Pending
+78,802,Review Commitment,Complete
+79,556,Receive Closing Package,Pending
+80,434,Receive Closing Package,Complete
+81,887,Balance With Lender,Complete
+82,235,Review Survey,Pending
+83,769,Title Search,Pending
+84,102,Review Commitment,Complete
+85,227,Confirm Closing,Complete
+86,413,Review Commitment,Pending
+87,551,Balance With Lender,Complete
+88,901,Review Tax Cert,Complete
+89,454,Review Commitment,Pending
+90,205,Title Search,Pending
+91,546,Title Search,Complete
+92,450,Review Survey,Complete
+93,442,Order Payoff,Pending
+94,247,Title Search,Pending
+95,231,Balance With Lender,Pending
+96,67,Review Commitment,Complete
+97,352,Review Commitment,Pending
+98,666,Review Commitment,Complete
+99,494,Review Commitment,Pending
+100,99,Review Tax Cert,Complete
+101,697,Review Tax Cert,Complete
+102,31,Confirm Closing,Complete
+103,936,Review Survey,Pending
+104,860,Order Payoff,Pending
+105,555,Confirm Closing,Pending
+106,546,Review Tax Cert,Complete
+107,788,Receive Closing Package,Pending
+108,977,Confirm Closing,Pending
+109,670,Balance With Lender,Complete
+110,816,Receive Closing Package,Pending
+111,722,Order Payoff,Pending
+112,220,Review Commitment,Complete
+113,866,Order Payoff,Complete
+114,899,Review Commitment,Complete
+115,36,Receive Closing Package,Pending
+116,527,Review Tax Cert,Complete
+117,952,Receive Closing Package,Pending
+118,668,Receive Closing Package,Pending
+119,895,Order Payoff,Pending
+120,319,Balance With Lender,Pending
+121,393,Review Commitment,Pending
+122,526,Confirm Closing,Pending
+123,813,Balance With Lender,Pending
+124,224,Balance With Lender,Pending
+125,430,Receive Closing Package,Complete
+126,539,Review Survey,Pending
+127,346,Review Commitment,Complete
+128,479,Review Survey,Complete
+129,768,Review Tax Cert,Pending
+130,246,Confirm Closing,Pending
+131,333,Receive Closing Package,Pending
+132,788,Balance With Lender,Complete
+133,509,Receive Closing Package,Pending
+134,287,Review Survey,Pending
+135,588,Review Survey,Pending
+136,928,Confirm Closing,Complete
+137,268,Review Survey,Complete
+138,742,Receive Closing Package,Pending
+139,571,Review Commitment,Complete
+140,255,Review Survey,Complete
+141,731,Title Search,Complete
+142,906,Title Search,Complete
+143,35,Balance With Lender,Complete
+144,187,Title Search,Pending
+145,856,Title Search,Pending
+146,994,Receive Closing Package,Pending
+147,159,Order Payoff,Pending
+148,780,Confirm Closing,Complete
+149,560,Title Search,Pending
+150,643,Review Survey,Complete
+151,290,Receive Closing Package,Complete
+152,209,Review Survey,Complete
+153,469,Title Search,Pending
+154,490,Confirm Closing,Complete
+155,476,Title Search,Complete
+156,403,Receive Closing Package,Pending
+157,759,Confirm Closing,Pending
+158,300,Review Survey,Complete
+159,905,Confirm Closing,Complete
+160,723,Title Search,Pending
+161,989,Balance With Lender,Pending
+162,299,Review Commitment,Complete
+163,683,Receive Closing Package,Pending
+164,709,Balance With Lender,Complete
+165,349,Review Survey,Pending
+166,711,Title Search,Pending
+167,11,Review Survey,Pending
+168,562,Review Commitment,Complete
+169,280,Review Commitment,Pending
+170,610,Review Commitment,Complete
+171,706,Review Commitment,Complete
+172,115,Order Payoff,Pending
+173,776,Confirm Closing,Complete
+174,299,Balance With Lender,Complete
+175,919,Review Survey,Complete
+176,178,Review Commitment,Pending
+177,699,Balance With Lender,Pending
+178,962,Title Search,Complete
+179,116,Review Commitment,Complete
+180,958,Review Commitment,Pending
+181,600,Title Search,Pending
+182,274,Review Tax Cert,Pending
+183,965,Review Tax Cert,Complete
+184,864,Title Search,Complete
+185,168,Review Commitment,Pending
+186,328,Balance With Lender,Pending
+187,663,Title Search,Complete
+188,309,Title Search,Pending
+189,162,Balance With Lender,Complete
+190,218,Review Tax Cert,Pending
+191,926,Review Survey,Pending
+192,693,Review Survey,Pending
+193,38,Confirm Closing,Complete
+194,741,Review Commitment,Pending
+195,556,Review Commitment,Complete
+196,519,Review Survey,Complete
+197,426,Review Commitment,Pending
+198,478,Review Survey,Pending
+199,473,Review Commitment,Pending
+200,7,Receive Closing Package,Complete
+201,936,Receive Closing Package,Complete
+202,18,Order Payoff,Pending
+203,218,Review Survey,Complete
+204,66,Review Commitment,Pending
+205,136,Review Survey,Complete
+206,304,Receive Closing Package,Pending
+207,865,Balance With Lender,Complete
+208,27,Review Commitment,Complete
+209,321,Balance With Lender,Pending
+210,300,Receive Closing Package,Pending
+211,687,Confirm Closing,Complete
+212,210,Review Survey,Complete
+213,953,Balance With Lender,Pending
+214,161,Balance With Lender,Complete
+215,241,Balance With Lender,Pending
+216,750,Balance With Lender,Complete
+217,201,Review Tax Cert,Pending
+218,900,Confirm Closing,Complete
+219,741,Title Search,Pending
+220,640,Order Payoff,Pending
+221,22,Review Survey,Pending
+222,160,Confirm Closing,Complete
+223,459,Title Search,Complete
+224,527,Review Commitment,Complete
+225,477,Receive Closing Package,Pending
+226,778,Review Commitment,Pending
+227,121,Review Commitment,Complete
+228,912,Review Survey,Complete
+229,220,Review Survey,Pending
+230,531,Review Tax Cert,Complete
+231,505,Order Payoff,Complete
+232,168,Review Commitment,Complete
+233,367,Receive Closing Package,Pending
+234,666,Review Commitment,Complete
+235,197,Order Payoff,Pending
+236,433,Review Commitment,Pending
+237,704,Balance With Lender,Pending
+238,372,Review Commitment,Complete
+239,322,Review Survey,Complete
+240,601,Receive Closing Package,Pending
+241,467,Review Survey,Pending
+242,503,Confirm Closing,Complete
+243,483,Review Tax Cert,Pending
+244,940,Review Commitment,Pending
+245,745,Review Commitment,Pending
+246,934,Order Payoff,Pending
+247,56,Receive Closing Package,Complete
+248,550,Confirm Closing,Pending
+249,753,Confirm Closing,Complete
+250,295,Review Commitment,Pending
+251,184,Review Commitment,Pending
+252,403,Order Payoff,Pending
+253,668,Balance With Lender,Pending
+254,102,Review Survey,Pending
+255,821,Review Commitment,Complete
+256,147,Balance With Lender,Complete
+257,155,Balance With Lender,Complete
+258,315,Title Search,Complete
+259,688,Title Search,Complete
+260,969,Confirm Closing,Pending
+261,471,Review Commitment,Complete
+262,284,Title Search,Complete
+263,553,Review Survey,Complete
+264,515,Confirm Closing,Pending
+265,282,Review Tax Cert,Complete
+266,319,Order Payoff,Pending
+267,845,Review Commitment,Complete
+268,557,Balance With Lender,Pending
+269,8,Title Search,Complete
+270,770,Receive Closing Package,Complete
+271,374,Review Commitment,Complete
+272,534,Review Tax Cert,Complete
+273,221,Balance With Lender,Pending
+274,343,Review Survey,Pending
+275,306,Review Tax Cert,Pending
+276,774,Review Commitment,Pending
+277,4,Order Payoff,Pending
+278,147,Review Commitment,Pending
+279,227,Balance With Lender,Pending
+280,318,Review Tax Cert,Pending
+281,662,Review Survey,Pending
+282,638,Review Commitment,Complete
+283,930,Balance With Lender,Complete
+284,491,Review Survey,Pending
+285,250,Title Search,Pending
+286,317,Confirm Closing,Complete
+287,414,Order Payoff,Pending
+288,387,Receive Closing Package,Pending
+289,477,Balance With Lender,Pending
+290,98,Confirm Closing,Pending
+291,887,Confirm Closing,Complete
+292,631,Receive Closing Package,Complete
+293,113,Receive Closing Package,Complete
+294,406,Balance With Lender,Complete
+295,379,Review Survey,Complete
+296,10,Review Tax Cert,Pending
+297,956,Review Commitment,Pending
+298,206,Confirm Closing,Complete
+299,510,Confirm Closing,Complete
+300,593,Review Tax Cert,Complete
+301,287,Review Survey,Pending
+302,855,Review Tax Cert,Complete
+303,388,Review Tax Cert,Pending
+304,137,Review Commitment,Pending
+305,96,Review Survey,Pending
+306,976,Review Commitment,Complete
+307,944,Title Search,Complete
+308,452,Confirm Closing,Pending
+309,403,Title Search,Complete
+310,958,Review Commitment,Complete
+311,746,Review Commitment,Complete
+312,365,Review Commitment,Complete
+313,900,Review Tax Cert,Pending
+314,956,Confirm Closing,Complete
+315,305,Balance With Lender,Pending
+316,425,Review Commitment,Pending
+317,458,Review Survey,Pending
+318,178,Balance With Lender,Complete
+319,729,Balance With Lender,Complete
+320,40,Review Commitment,Complete
+321,304,Order Payoff,Pending
+322,78,Title Search,Pending
+323,780,Order Payoff,Pending
+324,614,Confirm Closing,Complete
+325,431,Confirm Closing,Complete
+326,494,Review Survey,Complete
+327,238,Review Commitment,Complete
+328,555,Receive Closing Package,Pending
+329,907,Confirm Closing,Pending
+330,72,Review Survey,Complete
+331,175,Review Tax Cert,Pending
+332,172,Balance With Lender,Complete
+333,386,Order Payoff,Complete
+334,191,Receive Closing Package,Pending
+335,782,Review Commitment,Complete
+336,733,Review Tax Cert,Pending
+337,402,Title Search,Complete
+338,751,Order Payoff,Complete
+339,891,Review Tax Cert,Pending
+340,701,Review Survey,Pending
+341,667,Review Survey,Pending
+342,363,Confirm Closing,Pending
+343,608,Review Survey,Pending
+344,172,Balance With Lender,Complete
+345,783,Review Commitment,Complete
+346,823,Order Payoff,Pending
+347,323,Review Commitment,Complete
+348,682,Review Survey,Pending
+349,316,Review Commitment,Complete
+350,321,Review Commitment,Complete
+351,169,Order Payoff,Pending
+352,224,Confirm Closing,Pending
+353,231,Balance With Lender,Pending
+354,198,Review Tax Cert,Pending
+355,349,Title Search,Pending
+356,151,Review Commitment,Pending
+357,130,Confirm Closing,Pending
+358,215,Review Tax Cert,Pending
+359,878,Review Commitment,Complete
+360,145,Review Commitment,Complete
+361,959,Title Search,Pending
+362,111,Confirm Closing,Pending
+363,983,Receive Closing Package,Pending
+364,592,Review Commitment,Complete
+365,941,Review Tax Cert,Pending
+366,735,Confirm Closing,Complete
+367,617,Title Search,Pending
+368,272,Order Payoff,Pending
+369,270,Order Payoff,Complete
+370,397,Confirm Closing,Pending
+371,748,Review Commitment,Complete
+372,139,Title Search,Pending
+373,875,Order Payoff,Pending
+374,209,Receive Closing Package,Complete
+375,183,Review Survey,Complete
+376,734,Order Payoff,Pending
+377,416,Review Commitment,Pending
+378,854,Receive Closing Package,Complete
+379,482,Balance With Lender,Complete
+380,371,Review Commitment,Complete
+381,250,Title Search,Complete
+382,206,Review Survey,Pending
+383,900,Review Commitment,Pending
+384,323,Title Search,Pending
+385,395,Balance With Lender,Complete
+386,700,Receive Closing Package,Pending
+387,641,Review Commitment,Pending
+388,269,Order Payoff,Complete
+389,711,Title Search,Complete
+390,372,Review Commitment,Pending
+391,801,Title Search,Complete
+392,185,Title Search,Complete
+393,846,Order Payoff,Complete
+394,2,Confirm Closing,Complete
+395,887,Review Survey,Pending
+396,567,Review Commitment,Complete
+397,944,Title Search,Pending
+398,829,Review Commitment,Complete
+399,143,Receive Closing Package,Complete
+400,280,Receive Closing Package,Pending
+401,962,Review Survey,Complete
+402,960,Confirm Closing,Complete
+403,811,Title Search,Complete
+404,360,Order Payoff,Pending
+405,773,Review Commitment,Complete
+406,448,Balance With Lender,Complete
+407,292,Review Commitment,Pending
+408,184,Review Commitment,Pending
+409,69,Review Commitment,Complete
+410,678,Review Survey,Complete
+411,241,Review Tax Cert,Pending
+412,469,Order Payoff,Pending
+413,547,Confirm Closing,Pending
+414,796,Review Commitment,Pending
+415,71,Review Commitment,Pending
+416,258,Review Survey,Complete
+417,47,Balance With Lender,Pending
+418,945,Order Payoff,Pending
+419,763,Balance With Lender,Pending
+420,339,Order Payoff,Complete
+421,580,Review Tax Cert,Complete
+422,691,Title Search,Complete
+423,677,Confirm Closing,Pending
+424,232,Review Tax Cert,Pending
+425,600,Order Payoff,Pending
+426,238,Review Tax Cert,Pending
+427,236,Confirm Closing,Complete
+428,784,Receive Closing Package,Complete
+429,875,Review Commitment,Complete
+430,331,Balance With Lender,Pending
+431,753,Review Survey,Pending
+432,639,Review Tax Cert,Complete
+433,18,Order Payoff,Complete
+434,794,Order Payoff,Complete
+435,346,Receive Closing Package,Pending
+436,404,Review Commitment,Complete
+437,428,Review Commitment,Complete
+438,735,Review Commitment,Pending
+439,560,Order Payoff,Pending
+440,453,Review Commitment,Complete
+441,766,Confirm Closing,Pending
+442,543,Balance With Lender,Complete
+443,639,Title Search,Pending
+444,466,Confirm Closing,Complete
+445,850,Review Commitment,Pending
+446,274,Balance With Lender,Pending
+447,187,Review Commitment,Complete
+448,424,Order Payoff,Pending
+449,484,Review Survey,Complete
+450,426,Review Commitment,Pending
+451,383,Order Payoff,Complete
+452,543,Review Commitment,Complete
+453,697,Review Tax Cert,Complete
+454,679,Review Commitment,Complete
+455,901,Title Search,Complete
+456,197,Review Commitment,Pending
+457,454,Review Commitment,Complete
+458,281,Review Tax Cert,Complete
+459,12,Review Survey,Pending
+460,438,Review Commitment,Pending
+461,174,Review Commitment,Pending
+462,623,Review Tax Cert,Complete
+463,447,Review Commitment,Pending
+464,615,Order Payoff,Complete
+465,335,Confirm Closing,Pending
+466,243,Order Payoff,Complete
+467,142,Receive Closing Package,Complete
+468,447,Review Tax Cert,Complete
+469,289,Review Tax Cert,Pending
+470,420,Balance With Lender,Pending
+471,365,Order Payoff,Complete
+472,58,Receive Closing Package,Pending
+473,659,Review Commitment,Pending
+474,661,Confirm Closing,Pending
+475,448,Review Commitment,Complete
+476,182,Order Payoff,Complete
+477,413,Title Search,Pending
+478,780,Balance With Lender,Pending
+479,788,Review Commitment,Complete
+480,642,Receive Closing Package,Pending
+481,593,Review Tax Cert,Complete
+482,987,Title Search,Pending
+483,122,Review Tax Cert,Pending
+484,315,Balance With Lender,Complete
+485,37,Title Search,Complete
+486,839,Order Payoff,Complete
+487,986,Order Payoff,Pending
+488,302,Receive Closing Package,Pending
+489,825,Review Survey,Pending
+490,910,Review Commitment,Pending
+491,385,Review Commitment,Complete
+492,235,Review Survey,Pending
+493,507,Review Survey,Pending
+494,653,Review Commitment,Complete
+495,647,Receive Closing Package,Pending
+496,482,Title Search,Pending
+497,36,Review Survey,Complete
+498,622,Review Tax Cert,Pending
+499,628,Balance With Lender,Pending
+500,766,Confirm Closing,Complete
+501,712,Review Survey,Complete
+502,502,Order Payoff,Pending
+503,308,Review Commitment,Pending
+504,112,Review Commitment,Pending
+505,661,Review Survey,Complete
+506,55,Review Commitment,Pending
+507,402,Review Tax Cert,Complete
+508,877,Review Survey,Pending
+509,581,Receive Closing Package,Pending
+510,160,Review Tax Cert,Complete
+511,387,Review Tax Cert,Complete
+512,41,Title Search,Complete
+513,348,Review Survey,Complete
+514,574,Review Survey,Pending
+515,209,Confirm Closing,Pending
+516,397,Review Survey,Pending
+517,243,Receive Closing Package,Pending
+518,762,Confirm Closing,Pending
+519,136,Confirm Closing,Pending
+520,275,Order Payoff,Complete
+521,852,Review Commitment,Complete
+522,486,Review Commitment,Complete
+523,491,Receive Closing Package,Complete
+524,367,Review Commitment,Complete
+525,980,Order Payoff,Pending
+526,143,Review Commitment,Complete
+527,801,Order Payoff,Complete
+528,649,Confirm Closing,Complete
+529,898,Title Search,Pending
+530,350,Confirm Closing,Complete
+531,118,Review Tax Cert,Pending
+532,342,Review Commitment,Pending
+533,165,Receive Closing Package,Pending
+534,797,Title Search,Pending
+535,820,Balance With Lender,Complete
+536,273,Title Search,Pending
+537,866,Review Commitment,Pending
+538,988,Confirm Closing,Pending
+539,286,Title Search,Complete
+540,940,Title Search,Complete
+541,705,Balance With Lender,Pending
+542,721,Review Commitment,Pending
+543,5,Review Survey,Pending
+544,62,Receive Closing Package,Pending
+545,876,Title Search,Pending
+546,428,Review Commitment,Complete
+547,434,Review Tax Cert,Pending
+548,626,Balance With Lender,Pending
+549,369,Title Search,Pending
+550,271,Review Commitment,Pending
+551,806,Balance With Lender,Pending
+552,666,Review Tax Cert,Pending
+553,545,Balance With Lender,Complete
+554,908,Balance With Lender,Complete
+555,196,Review Commitment,Complete
+556,592,Review Commitment,Pending
+557,635,Balance With Lender,Pending
+558,760,Confirm Closing,Complete
+559,45,Order Payoff,Complete
+560,752,Review Commitment,Complete
+561,44,Balance With Lender,Pending
+562,180,Title Search,Pending
+563,131,Review Commitment,Complete
+564,665,Title Search,Pending
+565,774,Receive Closing Package,Pending
+566,731,Confirm Closing,Complete
+567,690,Title Search,Pending
+568,992,Title Search,Complete
+569,198,Review Commitment,Complete
+570,999,Title Search,Pending
+571,241,Review Survey,Pending
+572,825,Review Tax Cert,Pending
+573,683,Title Search,Complete
+574,165,Review Survey,Complete
+575,906,Balance With Lender,Complete
+576,421,Review Tax Cert,Complete
+577,341,Balance With Lender,Pending
+578,368,Review Commitment,Complete
+579,169,Confirm Closing,Pending
+580,495,Order Payoff,Pending
+581,38,Review Survey,Pending
+582,246,Review Tax Cert,Complete
+583,256,Review Commitment,Pending
+584,829,Title Search,Pending
+585,986,Review Tax Cert,Complete
+586,301,Balance With Lender,Complete
+587,490,Review Commitment,Complete
+588,545,Review Survey,Pending
+589,299,Review Commitment,Complete
+590,10,Review Survey,Complete
+591,310,Review Survey,Pending
+592,105,Confirm Closing,Pending
+593,130,Balance With Lender,Pending
+594,159,Review Tax Cert,Complete
+595,735,Review Survey,Complete
+596,840,Review Commitment,Pending
+597,587,Title Search,Pending
+598,405,Title Search,Pending
+599,964,Balance With Lender,Complete
+600,659,Order Payoff,Complete
+601,479,Receive Closing Package,Complete
+602,424,Confirm Closing,Pending
+603,620,Confirm Closing,Complete
+604,883,Title Search,Pending
+605,737,Title Search,Pending
+606,783,Receive Closing Package,Pending
+607,645,Review Commitment,Pending
+608,444,Confirm Closing,Complete
+609,130,Confirm Closing,Pending
+610,818,Order Payoff,Pending
+611,684,Confirm Closing,Pending
+612,42,Review Commitment,Pending
+613,804,Balance With Lender,Complete
+614,579,Review Survey,Pending
+615,323,Confirm Closing,Pending
+616,976,Order Payoff,Complete
+617,52,Balance With Lender,Pending
+618,110,Receive Closing Package,Pending
+619,921,Review Tax Cert,Complete
+620,846,Review Tax Cert,Pending
+621,840,Review Commitment,Pending
+622,602,Receive Closing Package,Complete
+623,715,Review Tax Cert,Pending
+624,471,Review Commitment,Pending
+625,374,Review Survey,Complete
+626,906,Balance With Lender,Complete
+627,464,Title Search,Complete
+628,714,Review Commitment,Pending
+629,500,Title Search,Complete
+630,834,Title Search,Pending
+631,590,Review Commitment,Pending
+632,421,Title Search,Complete
+633,824,Review Survey,Complete
+634,720,Review Commitment,Complete
+635,634,Order Payoff,Pending
+636,603,Review Commitment,Pending
+637,185,Balance With Lender,Complete
+638,750,Receive Closing Package,Pending
+639,332,Confirm Closing,Complete
+640,822,Order Payoff,Pending
+641,808,Review Survey,Complete
+642,987,Order Payoff,Pending
+643,220,Review Commitment,Complete
+644,584,Review Survey,Pending
+645,984,Review Survey,Complete
+646,343,Confirm Closing,Complete
+647,123,Order Payoff,Pending
+648,428,Title Search,Pending
+649,273,Receive Closing Package,Pending
+650,347,Confirm Closing,Complete
+651,10,Title Search,Complete
+652,870,Receive Closing Package,Complete
+653,591,Title Search,Pending
+654,618,Balance With Lender,Complete
+655,635,Review Commitment,Pending
+656,147,Confirm Closing,Pending
+657,280,Review Tax Cert,Pending
+658,51,Review Tax Cert,Complete
+659,109,Title Search,Pending
+660,780,Review Commitment,Pending
+661,888,Balance With Lender,Pending
+662,40,Review Tax Cert,Complete
+663,563,Title Search,Complete
+664,546,Title Search,Pending
+665,208,Review Survey,Pending
+666,574,Review Commitment,Pending
+667,939,Review Commitment,Complete
+668,659,Receive Closing Package,Pending
+669,657,Review Tax Cert,Complete
+670,370,Receive Closing Package,Complete
+671,736,Title Search,Complete
+672,542,Order Payoff,Pending
+673,419,Review Survey,Pending
+674,640,Review Tax Cert,Pending
+675,447,Review Tax Cert,Complete
+676,948,Title Search,Complete
+677,83,Balance With Lender,Pending
+678,187,Review Commitment,Pending
+679,935,Balance With Lender,Pending
+680,320,Order Payoff,Complete
+681,230,Order Payoff,Pending
+682,454,Order Payoff,Pending
+683,294,Review Tax Cert,Pending
+684,576,Confirm Closing,Pending
+685,404,Review Commitment,Complete
+686,942,Review Commitment,Pending
+687,320,Balance With Lender,Complete
+688,501,Confirm Closing,Pending
+689,621,Review Commitment,Pending
+690,890,Title Search,Complete
+691,503,Balance With Lender,Pending
+692,340,Title Search,Complete
+693,46,Confirm Closing,Pending
+694,801,Confirm Closing,Pending
+695,289,Review Survey,Pending
+696,43,Receive Closing Package,Complete
+697,784,Balance With Lender,Complete
+698,728,Review Survey,Complete
+699,367,Title Search,Complete
+700,515,Confirm Closing,Complete
+701,261,Balance With Lender,Complete
+702,379,Review Commitment,Pending
+703,528,Review Tax Cert,Complete
+704,990,Balance With Lender,Complete
+705,98,Review Commitment,Complete
+706,408,Review Survey,Complete
+707,802,Review Tax Cert,Pending
+708,114,Balance With Lender,Pending
+709,513,Confirm Closing,Pending
+710,346,Review Survey,Complete
+711,941,Review Survey,Complete
+712,125,Receive Closing Package,Pending
+713,604,Balance With Lender,Pending
+714,414,Title Search,Complete
+715,406,Title Search,Complete
+716,779,Review Survey,Pending
+717,837,Review Commitment,Complete
+718,220,Review Commitment,Complete
+719,831,Review Survey,Complete
+720,527,Order Payoff,Complete
+721,595,Balance With Lender,Pending
+722,950,Balance With Lender,Complete
+723,830,Receive Closing Package,Complete
+724,712,Balance With Lender,Complete
+725,150,Order Payoff,Pending
+726,796,Confirm Closing,Pending
+727,20,Review Commitment,Pending
+728,961,Order Payoff,Pending
+729,381,Review Tax Cert,Complete
+730,610,Balance With Lender,Complete
+731,116,Order Payoff,Complete
+732,815,Title Search,Complete
+733,387,Balance With Lender,Pending
+734,762,Receive Closing Package,Pending
+735,41,Review Commitment,Complete
+736,331,Title Search,Complete
+737,793,Title Search,Pending
+738,477,Review Survey,Complete
+739,63,Review Commitment,Complete
+740,589,Balance With Lender,Complete
+741,109,Review Tax Cert,Pending
+742,53,Review Commitment,Complete
+743,555,Balance With Lender,Pending
+744,630,Balance With Lender,Complete
+745,325,Balance With Lender,Pending
+746,224,Review Commitment,Pending
+747,108,Confirm Closing,Pending
+748,933,Receive Closing Package,Complete
+749,930,Review Commitment,Complete
+750,258,Review Commitment,Pending
+751,491,Balance With Lender,Pending
+752,85,Order Payoff,Complete
+753,45,Confirm Closing,Complete
+754,231,Review Tax Cert,Complete
+755,971,Review Commitment,Complete
+756,854,Review Commitment,Complete
+757,876,Confirm Closing,Complete
+758,645,Review Commitment,Pending
+759,806,Review Commitment,Pending
+760,753,Review Commitment,Complete
+761,567,Review Commitment,Pending
+762,309,Review Commitment,Complete
+763,957,Review Tax Cert,Complete
+764,616,Receive Closing Package,Pending
+765,96,Review Survey,Pending
+766,286,Review Survey,Complete
+767,150,Balance With Lender,Complete
+768,231,Title Search,Pending
+769,852,Balance With Lender,Pending
+770,407,Receive Closing Package,Pending
+771,188,Confirm Closing,Pending
+772,606,Review Commitment,Pending
+773,271,Confirm Closing,Complete
+774,506,Review Tax Cert,Pending
+775,799,Order Payoff,Complete
+776,910,Balance With Lender,Pending
+777,993,Title Search,Complete
+778,867,Title Search,Complete
+779,281,Confirm Closing,Pending
+780,851,Review Commitment,Pending
+781,402,Review Tax Cert,Pending
+782,713,Confirm Closing,Pending
+783,973,Review Commitment,Pending
+784,334,Review Tax Cert,Complete
+785,166,Review Commitment,Complete
+786,213,Review Commitment,Complete
+787,162,Review Tax Cert,Complete
+788,438,Balance With Lender,Pending
+789,930,Review Commitment,Pending
+790,635,Review Survey,Pending
+791,255,Order Payoff,Complete
+792,47,Receive Closing Package,Complete
+793,350,Title Search,Complete
+794,294,Review Commitment,Complete
+795,760,Review Tax Cert,Complete
+796,839,Receive Closing Package,Complete
+797,509,Confirm Closing,Complete
+798,180,Order Payoff,Pending
+799,179,Confirm Closing,Complete
+800,656,Review Commitment,Pending
+801,929,Receive Closing Package,Complete
+802,345,Review Tax Cert,Complete
+803,776,Review Tax Cert,Pending
+804,479,Confirm Closing,Pending
+805,226,Receive Closing Package,Complete
+806,377,Review Survey,Complete
+807,437,Review Commitment,Complete
+808,405,Review Commitment,Complete
+809,1,Review Commitment,Complete
+810,391,Review Commitment,Complete
+811,617,Order Payoff,Pending
+812,952,Balance With Lender,Pending
+813,473,Review Survey,Pending
+814,584,Receive Closing Package,Complete
+815,828,Confirm Closing,Complete
+816,695,Review Commitment,Pending
+817,252,Balance With Lender,Pending
+818,590,Title Search,Pending
+819,139,Confirm Closing,Complete
+820,382,Review Tax Cert,Complete
+821,115,Review Commitment,Complete
+822,828,Review Survey,Pending
+823,598,Review Tax Cert,Pending
+824,29,Review Commitment,Pending
+825,543,Review Commitment,Complete
+826,200,Review Commitment,Complete
+827,439,Order Payoff,Pending
+828,264,Order Payoff,Pending
+829,249,Receive Closing Package,Complete
+830,721,Confirm Closing,Complete
+831,204,Title Search,Complete
+832,54,Order Payoff,Complete
+833,976,Order Payoff,Complete
+834,428,Review Tax Cert,Pending
+835,701,Receive Closing Package,Complete
+836,312,Balance With Lender,Pending
+837,227,Confirm Closing,Pending
+838,46,Confirm Closing,Pending
+839,13,Confirm Closing,Pending
+840,814,Receive Closing Package,Complete
+841,39,Review Tax Cert,Pending
+842,925,Title Search,Pending
+843,925,Review Commitment,Complete
+844,109,Review Commitment,Complete
+845,903,Review Commitment,Pending
+846,901,Review Commitment,Pending
+847,625,Balance With Lender,Complete
+848,117,Receive Closing Package,Complete
+849,658,Order Payoff,Pending
+850,418,Review Commitment,Complete
+851,973,Review Commitment,Complete
+852,999,Confirm Closing,Pending
+853,564,Confirm Closing,Complete
+854,274,Review Survey,Complete
+855,420,Review Survey,Complete
+856,442,Balance With Lender,Pending
+857,911,Receive Closing Package,Pending
+858,912,Confirm Closing,Complete
+859,47,Receive Closing Package,Complete
+860,702,Review Commitment,Complete
+861,452,Title Search,Complete
+862,553,Receive Closing Package,Complete
+863,185,Title Search,Complete
+864,414,Review Tax Cert,Pending
+865,897,Order Payoff,Complete
+866,528,Review Survey,Complete
+867,650,Balance With Lender,Pending
+868,910,Review Survey,Complete
+869,435,Confirm Closing,Complete
+870,968,Review Commitment,Pending
+871,33,Title Search,Complete
+872,839,Review Commitment,Pending
+873,407,Review Tax Cert,Complete
+874,406,Confirm Closing,Complete
+875,366,Review Commitment,Pending
+876,951,Review Commitment,Pending
+877,645,Balance With Lender,Pending
+878,744,Receive Closing Package,Pending
+879,864,Confirm Closing,Complete
+880,93,Title Search,Complete
+881,770,Receive Closing Package,Pending
+882,775,Review Commitment,Complete
+883,85,Confirm Closing,Pending
+884,248,Title Search,Complete
+885,440,Title Search,Pending
+886,791,Review Survey,Complete
+887,865,Title Search,Complete
+888,452,Review Tax Cert,Complete
+889,4,Order Payoff,Complete
+890,525,Title Search,Complete
+891,184,Title Search,Pending
+892,340,Title Search,Complete
+893,313,Review Survey,Pending
+894,663,Confirm Closing,Pending
+895,539,Review Commitment,Pending
+896,687,Balance With Lender,Complete
+897,597,Balance With Lender,Pending
+898,406,Order Payoff,Pending
+899,601,Balance With Lender,Complete
+900,79,Title Search,Pending
+901,221,Receive Closing Package,Complete
+902,652,Review Survey,Complete
+903,160,Review Survey,Pending
+904,534,Review Survey,Complete
+905,204,Receive Closing Package,Pending
+906,436,Confirm Closing,Complete
+907,247,Title Search,Complete
+908,310,Review Commitment,Pending
+909,145,Order Payoff,Complete
+910,99,Confirm Closing,Pending
+911,83,Review Survey,Pending
+912,155,Review Commitment,Complete
+913,798,Review Commitment,Pending
+914,421,Balance With Lender,Pending
+915,232,Review Commitment,Pending
+916,123,Review Commitment,Pending
+917,426,Confirm Closing,Pending
+918,871,Review Commitment,Pending
+919,994,Review Commitment,Complete
+920,899,Review Survey,Complete
+921,870,Balance With Lender,Complete
+922,800,Balance With Lender,Complete
+923,233,Review Tax Cert,Complete
+924,153,Review Commitment,Pending
+925,720,Review Survey,Complete
+926,355,Review Survey,Pending
+927,771,Confirm Closing,Pending
+928,732,Review Commitment,Complete
+929,511,Title Search,Pending
+930,944,Review Commitment,Pending
+931,451,Receive Closing Package,Complete
+932,906,Order Payoff,Pending
+933,514,Confirm Closing,Complete
+934,660,Review Commitment,Pending
+935,787,Review Commitment,Complete
+936,977,Receive Closing Package,Complete
+937,879,Receive Closing Package,Complete
+938,803,Review Survey,Pending
+939,575,Order Payoff,Pending
+940,730,Review Commitment,Pending
+941,612,Review Survey,Pending
+942,206,Order Payoff,Complete
+943,423,Title Search,Complete
+944,439,Order Payoff,Complete
+945,687,Confirm Closing,Pending
+946,244,Review Commitment,Pending
+947,287,Review Survey,Complete
+948,844,Review Commitment,Pending
+949,93,Review Commitment,Pending
+950,408,Receive Closing Package,Pending
+951,902,Balance With Lender,Complete
+952,195,Order Payoff,Pending
+953,306,Review Commitment,Complete
+954,90,Order Payoff,Pending
+955,731,Order Payoff,Pending
+956,672,Review Commitment,Complete
+957,596,Order Payoff,Pending
+958,396,Review Tax Cert,Pending
+959,159,Receive Closing Package,Complete
+960,725,Order Payoff,Pending
+961,342,Review Commitment,Pending
+962,642,Review Tax Cert,Pending
+963,952,Review Commitment,Complete
+964,877,Review Commitment,Complete
+965,821,Review Commitment,Complete
+966,783,Review Commitment,Complete
+967,223,Balance With Lender,Pending
+968,531,Review Commitment,Complete
+969,277,Title Search,Pending
+970,796,Review Survey,Complete
+971,186,Review Survey,Complete
+972,476,Review Commitment,Pending
+973,154,Balance With Lender,Pending
+974,921,Review Tax Cert,Pending
+975,963,Review Commitment,Complete
+976,520,Title Search,Complete
+977,148,Title Search,Pending
+978,167,Receive Closing Package,Pending
+979,455,Review Commitment,Complete
+980,146,Order Payoff,Pending
+981,591,Title Search,Pending
+982,688,Review Tax Cert,Pending
+983,894,Balance With Lender,Complete
+984,585,Review Survey,Complete
+985,206,Review Survey,Pending
+986,372,Confirm Closing,Pending
+987,720,Order Payoff,Pending
+988,700,Title Search,Pending
+989,205,Review Survey,Complete
+990,232,Order Payoff,Complete
+991,275,Review Tax Cert,Complete
+992,637,Balance With Lender,Complete
+993,332,Confirm Closing,Complete
+994,941,Receive Closing Package,Complete
+995,627,Title Search,Pending
+996,1,Review Tax Cert,Pending
+997,805,Balance With Lender,Complete
+998,858,Title Search,Complete
+999,979,Balance With Lender,Complete
+1000,778,Receive Closing Package,Complete
+1001,935,Review Tax Cert,Complete
+1002,476,Review Commitment,Pending
+1003,481,Title Search,Complete
+1004,218,Receive Closing Package,Complete
+1005,41,Review Commitment,Complete
+1006,132,Review Commitment,Complete
+1007,89,Order Payoff,Complete
+1008,231,Balance With Lender,Complete
+1009,782,Review Commitment,Complete
+1010,160,Review Tax Cert,Complete
+1011,305,Review Commitment,Pending
+1012,3,Title Search,Pending
+1013,885,Review Commitment,Pending
+1014,339,Review Commitment,Pending
+1015,712,Review Survey,Pending
+1016,300,Review Commitment,Complete
+1017,657,Review Commitment,Complete
+1018,54,Title Search,Pending
+1019,626,Title Search,Complete
+1020,779,Review Commitment,Pending
+1021,800,Review Survey,Pending
+1022,279,Review Commitment,Pending
+1023,836,Review Commitment,Complete
+1024,847,Receive Closing Package,Complete
+1025,406,Receive Closing Package,Pending
+1026,100,Receive Closing Package,Complete
+1027,512,Order Payoff,Complete
+1028,177,Confirm Closing,Complete
+1029,886,Review Commitment,Pending
+1030,285,Review Commitment,Complete
+1031,258,Review Survey,Pending
+1032,683,Balance With Lender,Pending
+1033,776,Review Commitment,Complete
+1034,454,Review Tax Cert,Complete
+1035,708,Review Survey,Pending
+1036,453,Confirm Closing,Pending
+1037,15,Order Payoff,Pending
+1038,417,Confirm Closing,Pending
+1039,911,Receive Closing Package,Pending
+1040,388,Review Commitment,Complete
+1041,882,Review Commitment,Pending
+1042,206,Title Search,Complete
+1043,85,Order Payoff,Pending
+1044,64,Review Tax Cert,Pending
+1045,80,Title Search,Complete
+1046,528,Order Payoff,Pending
+1047,623,Order Payoff,Pending
+1048,55,Review Tax Cert,Complete
+1049,729,Confirm Closing,Pending
+1050,135,Order Payoff,Pending
+1051,838,Review Tax Cert,Complete
+1052,981,Order Payoff,Pending
+1053,587,Confirm Closing,Complete
+1054,509,Review Commitment,Complete
+1055,912,Receive Closing Package,Complete
+1056,341,Review Survey,Complete
+1057,753,Receive Closing Package,Complete
+1058,142,Title Search,Pending
+1059,109,Confirm Closing,Complete
+1060,132,Order Payoff,Complete
+1061,76,Review Tax Cert,Complete
+1062,209,Review Commitment,Complete
+1063,419,Review Tax Cert,Pending
+1064,174,Order Payoff,Pending
+1065,159,Receive Closing Package,Complete
+1066,862,Review Commitment,Complete
+1067,379,Receive Closing Package,Pending
+1068,440,Review Survey,Complete
+1069,801,Balance With Lender,Pending
+1070,702,Order Payoff,Complete
+1071,483,Receive Closing Package,Complete
+1072,763,Review Survey,Complete
+1073,163,Receive Closing Package,Complete
+1074,100,Review Tax Cert,Complete
+1075,14,Title Search,Complete
+1076,132,Review Commitment,Complete
+1077,352,Review Survey,Pending
+1078,354,Title Search,Complete
+1079,871,Review Survey,Pending
+1080,4,Confirm Closing,Complete
+1081,601,Review Tax Cert,Complete
+1082,428,Order Payoff,Complete
+1083,309,Review Survey,Pending
+1084,168,Review Commitment,Complete
+1085,351,Receive Closing Package,Pending
+1086,492,Confirm Closing,Pending
+1087,884,Confirm Closing,Complete
+1088,518,Title Search,Complete
+1089,510,Review Survey,Complete
+1090,989,Confirm Closing,Complete
+1091,400,Review Commitment,Complete
+1092,917,Order Payoff,Complete
+1093,848,Review Survey,Complete
+1094,477,Order Payoff,Pending
+1095,636,Receive Closing Package,Complete
+1096,755,Review Commitment,Complete
+1097,954,Order Payoff,Pending
+1098,547,Order Payoff,Pending
+1099,600,Review Commitment,Pending
+1100,167,Balance With Lender,Complete
+1101,894,Review Commitment,Pending
+1102,833,Review Survey,Complete
+1103,541,Review Commitment,Complete
+1104,842,Review Commitment,Complete
+1105,573,Review Survey,Complete
+1106,350,Review Tax Cert,Pending
+1107,622,Balance With Lender,Pending
+1108,41,Order Payoff,Complete
+1109,492,Confirm Closing,Pending
+1110,340,Title Search,Complete
+1111,395,Confirm Closing,Complete
+1112,913,Receive Closing Package,Complete
+1113,795,Review Survey,Pending
+1114,346,Balance With Lender,Complete
+1115,754,Review Tax Cert,Pending
+1116,81,Confirm Closing,Pending
+1117,846,Review Survey,Pending
+1118,589,Review Commitment,Complete
+1119,284,Review Commitment,Complete
+1120,690,Review Tax Cert,Complete
+1121,956,Review Commitment,Complete
+1122,388,Title Search,Pending
+1123,568,Title Search,Pending
+1124,281,Receive Closing Package,Complete
+1125,134,Balance With Lender,Complete
+1126,164,Confirm Closing,Pending
+1127,622,Confirm Closing,Complete
+1128,580,Review Survey,Pending
+1129,291,Review Tax Cert,Complete
+1130,79,Review Commitment,Pending
+1131,624,Review Survey,Complete
+1132,154,Review Tax Cert,Pending
+1133,6,Review Commitment,Pending
+1134,441,Confirm Closing,Pending
+1135,9,Review Commitment,Complete
+1136,179,Review Commitment,Complete
+1137,672,Review Commitment,Pending
+1138,399,Balance With Lender,Pending
+1139,386,Confirm Closing,Complete
+1140,166,Review Survey,Pending
+1141,151,Title Search,Complete
+1142,746,Receive Closing Package,Pending
+1143,117,Confirm Closing,Pending
+1144,281,Balance With Lender,Pending
+1145,783,Order Payoff,Pending
+1146,449,Order Payoff,Pending
+1147,122,Title Search,Pending
+1148,29,Review Commitment,Pending
+1149,935,Receive Closing Package,Complete
+1150,860,Review Tax Cert,Complete
+1151,997,Review Commitment,Pending
+1152,965,Balance With Lender,Complete
+1153,533,Review Tax Cert,Complete
+1154,489,Confirm Closing,Pending
+1155,284,Review Commitment,Pending
+1156,786,Balance With Lender,Pending
+1157,326,Review Commitment,Pending
+1158,400,Review Survey,Complete
+1159,345,Review Survey,Complete
+1160,71,Review Commitment,Pending
+1161,188,Confirm Closing,Pending
+1162,771,Review Commitment,Pending
+1163,874,Review Tax Cert,Pending
+1164,942,Review Commitment,Complete
+1165,820,Balance With Lender,Pending
+1166,898,Receive Closing Package,Pending
+1167,841,Order Payoff,Pending
+1168,286,Review Commitment,Pending
+1169,435,Receive Closing Package,Complete
+1170,620,Order Payoff,Pending
+1171,657,Receive Closing Package,Pending
+1172,822,Confirm Closing,Pending
+1173,289,Title Search,Complete
+1174,231,Review Tax Cert,Pending
+1175,347,Review Commitment,Pending
+1176,981,Receive Closing Package,Pending
+1177,324,Order Payoff,Complete
+1178,554,Review Survey,Pending
+1179,790,Order Payoff,Complete
+1180,281,Review Commitment,Pending
+1181,758,Balance With Lender,Pending
+1182,27,Balance With Lender,Complete
+1183,237,Review Commitment,Complete
+1184,915,Confirm Closing,Complete
+1185,153,Balance With Lender,Complete
+1186,740,Review Survey,Pending
+1187,451,Balance With Lender,Complete
+1188,381,Order Payoff,Complete
+1189,453,Confirm Closing,Pending
+1190,917,Review Commitment,Pending
+1191,267,Order Payoff,Complete
+1192,742,Balance With Lender,Pending
+1193,626,Confirm Closing,Pending
+1194,874,Review Tax Cert,Pending
+1195,928,Review Commitment,Pending
+1196,8,Order Payoff,Pending
+1197,772,Review Commitment,Pending
+1198,663,Review Survey,Pending
+1199,626,Title Search,Complete
+1200,799,Review Commitment,Pending
+1201,965,Receive Closing Package,Pending
+1202,518,Order Payoff,Pending
+1203,415,Title Search,Pending
+1204,889,Title Search,Complete
+1205,444,Review Commitment,Complete
+1206,845,Receive Closing Package,Complete
+1207,227,Review Tax Cert,Complete
+1208,822,Review Tax Cert,Pending
+1209,493,Confirm Closing,Pending
+1210,213,Confirm Closing,Complete
+1211,947,Balance With Lender,Complete
+1212,945,Confirm Closing,Complete
+1213,15,Review Commitment,Complete
+1214,553,Order Payoff,Complete
+1215,874,Confirm Closing,Pending
+1216,4,Receive Closing Package,Complete
+1217,132,Order Payoff,Pending
+1218,325,Review Tax Cert,Pending
+1219,623,Receive Closing Package,Complete
+1220,920,Review Survey,Complete
+1221,820,Review Commitment,Pending
+1222,95,Title Search,Pending
+1223,570,Review Commitment,Pending
+1224,196,Review Commitment,Complete
+1225,935,Balance With Lender,Pending
+1226,128,Balance With Lender,Complete
+1227,262,Confirm Closing,Pending
+1228,560,Balance With Lender,Pending
+1229,144,Title Search,Pending
+1230,721,Review Tax Cert,Complete
+1231,35,Review Commitment,Complete
+1232,418,Title Search,Pending
+1233,5,Title Search,Complete
+1234,210,Review Commitment,Complete
+1235,484,Confirm Closing,Complete
+1236,285,Balance With Lender,Complete
+1237,828,Title Search,Complete
+1238,295,Review Commitment,Complete
+1239,952,Review Commitment,Pending
+1240,543,Review Commitment,Complete
+1241,182,Confirm Closing,Pending
+1242,54,Review Survey,Complete
+1243,703,Review Tax Cert,Pending
+1244,658,Confirm Closing,Pending
+1245,920,Review Commitment,Complete
+1246,934,Review Survey,Pending
+1247,988,Title Search,Complete
+1248,977,Review Survey,Pending
+1249,457,Review Survey,Pending
+1250,643,Balance With Lender,Complete
+1251,733,Review Survey,Complete
+1252,393,Title Search,Pending
+1253,380,Receive Closing Package,Pending
+1254,729,Title Search,Complete
+1255,310,Review Commitment,Pending
+1256,630,Review Tax Cert,Pending
+1257,978,Balance With Lender,Complete
+1258,459,Review Tax Cert,Pending
+1259,459,Review Tax Cert,Pending
+1260,419,Order Payoff,Complete
+1261,938,Review Survey,Complete
+1262,56,Confirm Closing,Pending
+1263,276,Confirm Closing,Pending
+1264,445,Review Survey,Pending
+1265,393,Review Commitment,Pending
+1266,146,Review Survey,Pending
+1267,648,Title Search,Complete
+1268,166,Order Payoff,Pending
+1269,639,Confirm Closing,Complete
+1270,615,Review Survey,Pending
+1271,443,Title Search,Complete
+1272,339,Review Tax Cert,Pending
+1273,16,Title Search,Complete
+1274,910,Review Commitment,Complete
+1275,377,Confirm Closing,Pending
+1276,723,Confirm Closing,Complete
+1277,941,Order Payoff,Pending
+1278,127,Order Payoff,Complete
+1279,313,Balance With Lender,Complete
+1280,91,Review Commitment,Complete
+1281,622,Review Commitment,Complete
+1282,173,Order Payoff,Pending
+1283,402,Balance With Lender,Complete
+1284,610,Title Search,Pending
+1285,831,Balance With Lender,Pending
+1286,80,Confirm Closing,Pending
+1287,279,Review Commitment,Pending
+1288,847,Title Search,Complete
+1289,803,Order Payoff,Complete
+1290,699,Confirm Closing,Pending
+1291,106,Order Payoff,Pending
+1292,166,Receive Closing Package,Pending
+1293,809,Review Tax Cert,Complete
+1294,483,Balance With Lender,Pending
+1295,420,Review Survey,Complete
+1296,32,Receive Closing Package,Pending
+1297,357,Order Payoff,Pending
+1298,625,Review Survey,Pending
+1299,770,Review Tax Cert,Complete
+1300,969,Balance With Lender,Pending
+1301,730,Balance With Lender,Pending
+1302,311,Review Commitment,Complete
+1303,906,Review Commitment,Complete
+1304,234,Review Commitment,Pending
+1305,906,Confirm Closing,Pending
+1306,497,Review Tax Cert,Pending
+1307,188,Balance With Lender,Complete
+1308,391,Review Commitment,Pending
+1309,115,Review Survey,Pending
+1310,522,Review Survey,Pending
+1311,962,Review Tax Cert,Pending
+1312,952,Review Commitment,Complete
+1313,386,Review Tax Cert,Complete
+1314,934,Receive Closing Package,Complete
+1315,246,Receive Closing Package,Complete
+1316,423,Review Commitment,Pending
+1317,274,Review Tax Cert,Complete
+1318,462,Title Search,Pending
+1319,599,Review Commitment,Complete
+1320,527,Review Commitment,Complete
+1321,962,Review Commitment,Pending
+1322,530,Review Survey,Complete
+1323,211,Receive Closing Package,Complete
+1324,212,Receive Closing Package,Pending
+1325,648,Receive Closing Package,Pending
+1326,419,Review Survey,Pending
+1327,228,Receive Closing Package,Complete
+1328,982,Order Payoff,Pending
+1329,764,Balance With Lender,Complete
+1330,514,Title Search,Complete
+1331,686,Review Tax Cert,Pending
+1332,632,Review Commitment,Complete
+1333,969,Receive Closing Package,Pending
+1334,335,Review Tax Cert,Pending
+1335,182,Receive Closing Package,Pending
+1336,800,Review Commitment,Complete
+1337,854,Title Search,Pending
+1338,374,Order Payoff,Complete
+1339,995,Review Tax Cert,Complete
+1340,239,Title Search,Complete
+1341,908,Review Tax Cert,Complete
+1342,918,Confirm Closing,Pending
+1343,217,Review Commitment,Complete
+1344,694,Review Commitment,Pending
+1345,261,Review Commitment,Complete
+1346,625,Balance With Lender,Pending
+1347,632,Review Tax Cert,Complete
+1348,672,Receive Closing Package,Complete
+1349,852,Balance With Lender,Pending
+1350,406,Title Search,Pending
+1351,902,Confirm Closing,Pending
+1352,680,Balance With Lender,Complete
+1353,744,Review Tax Cert,Pending
+1354,897,Order Payoff,Complete
+1355,241,Title Search,Pending
+1356,538,Balance With Lender,Complete
+1357,565,Review Commitment,Pending
+1358,988,Review Commitment,Complete
+1359,170,Confirm Closing,Pending
+1360,903,Review Commitment,Pending
+1361,70,Title Search,Pending
+1362,871,Review Tax Cert,Pending
+1363,905,Review Tax Cert,Pending
+1364,106,Balance With Lender,Complete
+1365,350,Balance With Lender,Pending
+1366,154,Review Tax Cert,Complete
+1367,845,Confirm Closing,Pending
+1368,485,Review Commitment,Complete
+1369,168,Review Tax Cert,Pending
+1370,401,Receive Closing Package,Complete
+1371,363,Receive Closing Package,Pending
+1372,351,Review Tax Cert,Pending
+1373,503,Review Survey,Pending
+1374,818,Confirm Closing,Complete
+1375,341,Balance With Lender,Pending
+1376,430,Review Commitment,Pending
+1377,788,Review Commitment,Pending
+1378,218,Review Commitment,Pending
+1379,852,Receive Closing Package,Complete
+1380,75,Review Commitment,Complete
+1381,668,Receive Closing Package,Pending
+1382,880,Order Payoff,Complete
+1383,622,Review Survey,Pending
+1384,833,Review Commitment,Pending
+1385,918,Receive Closing Package,Pending
+1386,372,Balance With Lender,Pending
+1387,471,Title Search,Pending
+1388,95,Confirm Closing,Complete
+1389,651,Title Search,Complete
+1390,591,Review Survey,Pending
+1391,186,Order Payoff,Complete
+1392,725,Review Survey,Complete
+1393,999,Title Search,Complete
+1394,458,Review Commitment,Pending
+1395,36,Review Commitment,Complete
+1396,722,Review Commitment,Complete
+1397,869,Confirm Closing,Pending
+1398,518,Title Search,Complete
+1399,717,Review Survey,Pending
+1400,752,Balance With Lender,Pending
+1401,925,Title Search,Complete
+1402,948,Review Commitment,Complete
+1403,791,Review Tax Cert,Complete
+1404,963,Receive Closing Package,Pending
+1405,100,Review Survey,Complete
+1406,409,Review Commitment,Pending
+1407,340,Review Survey,Complete
+1408,534,Balance With Lender,Pending
+1409,938,Title Search,Complete
+1410,462,Review Commitment,Pending
+1411,605,Title Search,Pending
+1412,992,Balance With Lender,Pending
+1413,756,Balance With Lender,Pending
+1414,944,Receive Closing Package,Complete
+1415,793,Confirm Closing,Complete
+1416,843,Review Commitment,Complete
+1417,767,Review Survey,Complete
+1418,394,Balance With Lender,Complete
+1419,764,Review Survey,Complete
+1420,177,Review Survey,Complete
+1421,374,Review Survey,Complete
+1422,700,Balance With Lender,Pending
+1423,572,Balance With Lender,Pending
+1424,983,Confirm Closing,Pending
+1425,258,Confirm Closing,Pending
+1426,24,Confirm Closing,Pending
+1427,384,Review Survey,Pending
+1428,820,Order Payoff,Complete
+1429,907,Review Commitment,Pending
+1430,786,Title Search,Pending
+1431,20,Balance With Lender,Complete
+1432,537,Order Payoff,Complete
+1433,945,Review Tax Cert,Pending
+1434,801,Review Tax Cert,Complete
+1435,893,Review Survey,Complete
+1436,77,Review Commitment,Complete
+1437,769,Review Survey,Complete
+1438,881,Review Survey,Pending
+1439,69,Title Search,Pending
+1440,800,Review Tax Cert,Complete
+1441,459,Title Search,Complete
+1442,488,Review Commitment,Complete
+1443,393,Review Commitment,Pending
+1444,973,Review Tax Cert,Pending
+1445,912,Review Commitment,Complete
+1446,699,Order Payoff,Pending
+1447,305,Confirm Closing,Pending
+1448,869,Title Search,Pending
+1449,604,Confirm Closing,Complete
+1450,864,Review Commitment,Complete
+1451,279,Title Search,Complete
+1452,341,Review Commitment,Pending
+1453,529,Order Payoff,Complete
+1454,854,Confirm Closing,Complete
+1455,653,Receive Closing Package,Complete
+1456,522,Title Search,Pending
+1457,782,Review Survey,Pending
+1458,466,Review Commitment,Complete
+1459,770,Confirm Closing,Complete
+1460,340,Review Survey,Complete
+1461,916,Review Commitment,Pending
+1462,585,Confirm Closing,Complete
+1463,231,Confirm Closing,Pending
+1464,600,Review Tax Cert,Pending
+1465,121,Balance With Lender,Complete
+1466,230,Title Search,Pending
+1467,678,Review Tax Cert,Pending
+1468,883,Balance With Lender,Complete
+1469,992,Confirm Closing,Pending
+1470,394,Confirm Closing,Pending
+1471,837,Title Search,Pending
+1472,10,Review Tax Cert,Complete
+1473,354,Review Commitment,Complete
+1474,249,Balance With Lender,Pending
+1475,665,Review Commitment,Pending
+1476,697,Receive Closing Package,Complete
+1477,735,Review Tax Cert,Pending
+1478,909,Review Commitment,Pending
+1479,607,Review Tax Cert,Complete
+1480,26,Review Tax Cert,Complete
+1481,182,Confirm Closing,Pending
+1482,575,Balance With Lender,Pending
+1483,910,Title Search,Complete
+1484,132,Title Search,Complete
+1485,216,Review Survey,Complete
+1486,463,Title Search,Complete
+1487,436,Review Tax Cert,Pending
+1488,219,Review Commitment,Pending
+1489,737,Review Commitment,Complete
+1490,273,Review Survey,Pending
+1491,294,Balance With Lender,Complete
+1492,894,Title Search,Pending
+1493,542,Confirm Closing,Pending
+1494,883,Review Survey,Complete
+1495,44,Review Tax Cert,Pending
+1496,779,Balance With Lender,Pending
+1497,964,Review Tax Cert,Pending
+1498,288,Order Payoff,Pending
+1499,16,Confirm Closing,Pending
+1500,505,Confirm Closing,Pending
+1501,130,Review Commitment,Pending
+1502,911,Order Payoff,Pending
+1503,692,Confirm Closing,Complete
+1504,760,Review Commitment,Pending
+1505,896,Review Tax Cert,Pending
+1506,711,Order Payoff,Complete
+1507,547,Review Tax Cert,Complete
+1508,850,Review Survey,Complete
+1509,305,Order Payoff,Pending
+1510,741,Review Commitment,Pending
+1511,480,Review Commitment,Complete
+1512,956,Title Search,Pending
+1513,368,Order Payoff,Pending
+1514,63,Confirm Closing,Complete
+1515,270,Title Search,Complete
+1516,763,Receive Closing Package,Pending
+1517,638,Receive Closing Package,Complete
+1518,688,Review Commitment,Pending
+1519,560,Review Commitment,Pending
+1520,499,Order Payoff,Complete
+1521,405,Balance With Lender,Pending
+1522,839,Balance With Lender,Complete
+1523,162,Review Commitment,Complete
+1524,3,Order Payoff,Complete
+1525,333,Balance With Lender,Complete
+1526,432,Balance With Lender,Pending
+1527,540,Review Commitment,Pending
+1528,843,Review Survey,Pending
+1529,659,Review Commitment,Pending
+1530,602,Order Payoff,Pending
+1531,229,Review Survey,Complete
+1532,159,Confirm Closing,Pending
+1533,928,Title Search,Pending
+1534,208,Review Commitment,Pending
+1535,548,Confirm Closing,Complete
+1536,67,Review Commitment,Pending
+1537,820,Order Payoff,Complete
+1538,919,Confirm Closing,Complete
+1539,492,Review Commitment,Complete
+1540,5,Review Tax Cert,Pending
+1541,733,Receive Closing Package,Pending
+1542,922,Confirm Closing,Complete
+1543,808,Title Search,Pending
+1544,113,Review Survey,Pending
+1545,858,Confirm Closing,Pending
+1546,831,Review Survey,Complete
+1547,275,Review Commitment,Pending
+1548,542,Balance With Lender,Complete
+1549,73,Review Survey,Pending
+1550,525,Title Search,Pending
+1551,579,Review Commitment,Pending
+1552,772,Review Tax Cert,Complete
+1553,29,Review Tax Cert,Pending
+1554,302,Review Commitment,Complete
+1555,586,Confirm Closing,Complete
+1556,109,Review Commitment,Complete
+1557,406,Confirm Closing,Complete
+1558,362,Title Search,Pending
+1559,856,Order Payoff,Complete
+1560,115,Receive Closing Package,Pending
+1561,688,Order Payoff,Pending
+1562,491,Review Commitment,Complete
+1563,484,Review Survey,Complete
+1564,103,Review Tax Cert,Complete
+1565,149,Title Search,Complete
+1566,419,Receive Closing Package,Pending
+1567,862,Order Payoff,Pending
+1568,910,Review Tax Cert,Pending
+1569,127,Review Tax Cert,Complete
+1570,210,Review Commitment,Pending
+1571,884,Review Tax Cert,Complete
+1572,772,Order Payoff,Complete
+1573,70,Review Commitment,Complete
+1574,810,Review Commitment,Complete
+1575,266,Review Commitment,Pending
+1576,16,Confirm Closing,Pending
+1577,13,Order Payoff,Complete
+1578,236,Confirm Closing,Complete
+1579,573,Receive Closing Package,Pending
+1580,441,Review Survey,Complete
+1581,889,Review Tax Cert,Complete
+1582,663,Order Payoff,Pending
+1583,482,Order Payoff,Complete
+1584,354,Review Tax Cert,Complete
+1585,73,Review Survey,Pending
+1586,928,Confirm Closing,Pending
+1587,846,Receive Closing Package,Pending
+1588,665,Title Search,Complete
+1589,516,Balance With Lender,Pending
+1590,769,Confirm Closing,Pending
+1591,297,Confirm Closing,Pending
+1592,97,Receive Closing Package,Complete
+1593,524,Review Commitment,Complete
+1594,999,Order Payoff,Pending
+1595,682,Receive Closing Package,Pending
+1596,490,Confirm Closing,Pending
+1597,534,Confirm Closing,Complete
+1598,335,Receive Closing Package,Pending
+1599,102,Balance With Lender,Complete
+1600,594,Review Commitment,Pending
+1601,806,Review Commitment,Pending
+1602,597,Balance With Lender,Pending
+1603,487,Balance With Lender,Pending
+1604,694,Confirm Closing,Pending
+1605,962,Review Tax Cert,Pending
+1606,541,Receive Closing Package,Pending
+1607,422,Review Commitment,Pending
+1608,884,Review Survey,Pending
+1609,220,Review Tax Cert,Complete
+1610,364,Receive Closing Package,Pending
+1611,289,Review Survey,Complete
+1612,119,Review Survey,Complete
+1613,306,Review Commitment,Complete
+1614,949,Review Commitment,Pending
+1615,283,Confirm Closing,Pending
+1616,744,Title Search,Complete
+1617,636,Review Commitment,Complete
+1618,959,Review Survey,Complete
+1619,107,Review Commitment,Complete
+1620,148,Order Payoff,Pending
+1621,13,Review Tax Cert,Pending
+1622,883,Receive Closing Package,Complete
+1623,401,Review Commitment,Complete
+1624,936,Review Commitment,Pending
+1625,806,Review Tax Cert,Pending
+1626,28,Review Commitment,Pending
+1627,229,Title Search,Complete
+1628,113,Review Commitment,Complete
+1629,273,Review Survey,Complete
+1630,885,Confirm Closing,Complete
+1631,282,Review Tax Cert,Pending
+1632,760,Confirm Closing,Complete
+1633,933,Review Survey,Complete
+1634,859,Title Search,Pending
+1635,267,Review Tax Cert,Complete
+1636,119,Review Commitment,Pending
+1637,24,Review Tax Cert,Pending
+1638,582,Balance With Lender,Complete
+1639,92,Review Commitment,Complete
+1640,275,Review Survey,Pending
+1641,157,Review Survey,Complete
+1642,107,Review Survey,Pending
+1643,211,Review Commitment,Pending
+1644,575,Review Commitment,Complete
+1645,569,Order Payoff,Complete
+1646,516,Balance With Lender,Pending
+1647,712,Balance With Lender,Pending
+1648,255,Review Commitment,Pending
+1649,135,Receive Closing Package,Pending
+1650,725,Receive Closing Package,Complete
+1651,259,Review Survey,Pending
+1652,608,Review Commitment,Complete
+1653,734,Title Search,Pending
+1654,236,Confirm Closing,Pending
+1655,506,Review Commitment,Complete
+1656,393,Review Survey,Complete
+1657,309,Review Commitment,Complete
+1658,288,Title Search,Pending
+1659,136,Review Survey,Complete
+1660,274,Order Payoff,Pending
+1661,131,Order Payoff,Pending
+1662,565,Title Search,Complete
+1663,852,Order Payoff,Complete
+1664,12,Receive Closing Package,Complete
+1665,779,Title Search,Pending
+1666,527,Review Survey,Pending
+1667,36,Order Payoff,Complete
+1668,95,Order Payoff,Pending
+1669,709,Confirm Closing,Pending
+1670,155,Review Tax Cert,Pending
+1671,988,Order Payoff,Complete
+1672,991,Review Commitment,Pending
+1673,387,Review Commitment,Pending
+1674,416,Confirm Closing,Pending
+1675,739,Title Search,Complete
+1676,409,Balance With Lender,Complete
+1677,849,Review Commitment,Pending
+1678,350,Review Survey,Complete
+1679,414,Order Payoff,Complete
+1680,54,Review Commitment,Complete
+1681,976,Confirm Closing,Pending
+1682,307,Confirm Closing,Pending
+1683,131,Review Commitment,Pending
+1684,27,Review Commitment,Complete
+1685,262,Review Commitment,Complete
+1686,595,Review Commitment,Pending
+1687,759,Review Survey,Complete
+1688,462,Review Survey,Complete
+1689,456,Review Survey,Complete
+1690,920,Receive Closing Package,Pending
+1691,850,Receive Closing Package,Pending
+1692,537,Review Commitment,Complete
+1693,309,Review Commitment,Pending
+1694,499,Title Search,Pending
+1695,558,Balance With Lender,Pending
+1696,110,Review Tax Cert,Complete
+1697,955,Review Commitment,Complete
+1698,623,Confirm Closing,Pending
+1699,47,Review Commitment,Pending
+1700,819,Balance With Lender,Pending
+1701,235,Confirm Closing,Complete
+1702,60,Review Commitment,Complete
+1703,642,Order Payoff,Pending
+1704,409,Confirm Closing,Pending
+1705,726,Title Search,Complete
+1706,88,Balance With Lender,Pending
+1707,117,Order Payoff,Complete
+1708,403,Order Payoff,Pending
+1709,768,Receive Closing Package,Pending
+1710,287,Order Payoff,Pending
+1711,749,Review Tax Cert,Complete
+1712,38,Review Survey,Pending
+1713,467,Review Commitment,Complete
+1714,546,Confirm Closing,Pending
+1715,66,Title Search,Complete
+1716,646,Balance With Lender,Pending
+1717,342,Review Commitment,Pending
+1718,713,Receive Closing Package,Pending
+1719,658,Confirm Closing,Pending
+1720,375,Receive Closing Package,Pending
+1721,566,Review Commitment,Pending
+1722,809,Balance With Lender,Pending
+1723,3,Review Tax Cert,Pending
+1724,316,Balance With Lender,Pending
+1725,414,Title Search,Pending
+1726,14,Title Search,Complete
+1727,381,Order Payoff,Complete
+1728,476,Review Survey,Complete
+1729,525,Confirm Closing,Pending
+1730,785,Review Tax Cert,Pending
+1731,296,Review Tax Cert,Pending
+1732,407,Review Commitment,Pending
+1733,831,Confirm Closing,Pending
+1734,987,Review Commitment,Pending
+1735,62,Confirm Closing,Pending
+1736,726,Confirm Closing,Complete
+1737,232,Balance With Lender,Complete
+1738,101,Balance With Lender,Complete
+1739,225,Confirm Closing,Pending
+1740,844,Balance With Lender,Complete
+1741,228,Title Search,Pending
+1742,340,Balance With Lender,Complete
+1743,696,Receive Closing Package,Complete
+1744,516,Review Commitment,Pending
+1745,657,Review Commitment,Complete
+1746,697,Order Payoff,Pending
+1747,613,Receive Closing Package,Pending
+1748,668,Review Survey,Complete
+1749,836,Review Commitment,Complete
+1750,974,Review Survey,Pending
+1751,704,Review Commitment,Pending
+1752,923,Review Commitment,Pending
+1753,995,Review Survey,Complete
+1754,585,Review Tax Cert,Pending
+1755,55,Review Survey,Complete
+1756,755,Review Tax Cert,Complete
+1757,988,Review Commitment,Pending
+1758,472,Receive Closing Package,Pending
+1759,981,Review Commitment,Pending
+1760,834,Title Search,Pending
+1761,698,Balance With Lender,Pending
+1762,848,Confirm Closing,Complete
+1763,275,Review Commitment,Complete
+1764,678,Review Tax Cert,Pending
+1765,973,Title Search,Complete
+1766,846,Review Survey,Pending
+1767,127,Title Search,Complete
+1768,344,Review Survey,Complete
+1769,501,Review Survey,Complete
+1770,188,Review Commitment,Pending
+1771,115,Receive Closing Package,Pending
+1772,362,Review Commitment,Complete
+1773,468,Balance With Lender,Pending
+1774,409,Order Payoff,Complete
+1775,595,Confirm Closing,Pending
+1776,359,Confirm Closing,Complete
+1777,691,Balance With Lender,Pending
+1778,132,Balance With Lender,Complete
+1779,201,Review Commitment,Complete
+1780,445,Title Search,Pending
+1781,35,Balance With Lender,Complete
+1782,468,Receive Closing Package,Pending
+1783,550,Order Payoff,Pending
+1784,847,Title Search,Complete
+1785,418,Confirm Closing,Complete
+1786,709,Review Commitment,Pending
+1787,388,Review Commitment,Pending
+1788,882,Receive Closing Package,Complete
+1789,10,Confirm Closing,Pending
+1790,774,Review Tax Cert,Complete
+1791,439,Review Survey,Pending
+1792,846,Review Commitment,Pending
+1793,973,Title Search,Complete
+1794,708,Title Search,Complete
+1795,677,Review Commitment,Complete
+1796,180,Review Survey,Pending
+1797,973,Balance With Lender,Pending
+1798,383,Balance With Lender,Pending
+1799,563,Order Payoff,Complete
+1800,808,Review Survey,Pending
+1801,645,Order Payoff,Complete
+1802,780,Confirm Closing,Pending
+1803,221,Balance With Lender,Pending
+1804,252,Receive Closing Package,Pending
+1805,445,Title Search,Pending
+1806,682,Receive Closing Package,Complete
+1807,375,Confirm Closing,Complete
+1808,981,Title Search,Pending
+1809,10,Title Search,Pending
+1810,189,Review Survey,Complete
+1811,838,Balance With Lender,Complete
+1812,775,Title Search,Pending
+1813,439,Review Commitment,Pending
+1814,915,Order Payoff,Complete
+1815,155,Confirm Closing,Complete
+1816,231,Balance With Lender,Pending
+1817,133,Review Commitment,Pending
+1818,643,Review Tax Cert,Pending
+1819,558,Confirm Closing,Complete
+1820,286,Review Commitment,Complete
+1821,870,Review Commitment,Complete
+1822,816,Order Payoff,Pending
+1823,797,Receive Closing Package,Complete
+1824,570,Title Search,Pending
+1825,396,Review Commitment,Complete
+1826,787,Review Commitment,Pending
+1827,451,Confirm Closing,Pending
+1828,403,Review Survey,Pending
+1829,115,Receive Closing Package,Complete
+1830,194,Balance With Lender,Complete
+1831,861,Review Commitment,Complete
+1832,485,Review Commitment,Pending
+1833,371,Receive Closing Package,Pending
+1834,196,Order Payoff,Complete
+1835,854,Balance With Lender,Pending
+1836,878,Review Tax Cert,Complete
+1837,318,Title Search,Complete
+1838,669,Review Tax Cert,Complete
+1839,542,Review Commitment,Complete
+1840,823,Receive Closing Package,Complete
+1841,489,Review Tax Cert,Complete
+1842,66,Review Tax Cert,Complete
+1843,635,Confirm Closing,Complete
+1844,962,Review Commitment,Pending
+1845,706,Review Commitment,Complete
+1846,307,Review Commitment,Pending
+1847,130,Receive Closing Package,Pending
+1848,384,Review Commitment,Complete
+1849,841,Review Tax Cert,Pending
+1850,283,Review Tax Cert,Complete
+1851,935,Review Survey,Pending
+1852,430,Review Commitment,Complete
+1853,334,Review Survey,Pending
+1854,497,Confirm Closing,Pending
+1855,732,Review Tax Cert,Pending
+1856,628,Title Search,Complete
+1857,209,Title Search,Pending
+1858,922,Order Payoff,Complete
+1859,833,Confirm Closing,Pending
+1860,468,Balance With Lender,Pending
+1861,662,Review Survey,Pending
+1862,986,Review Commitment,Pending
+1863,696,Order Payoff,Pending
+1864,903,Balance With Lender,Complete
+1865,1000,Title Search,Complete
+1866,272,Review Survey,Pending
+1867,294,Balance With Lender,Pending
+1868,923,Title Search,Pending
+1869,162,Confirm Closing,Complete
+1870,284,Confirm Closing,Pending
+1871,433,Review Survey,Complete
+1872,238,Balance With Lender,Pending
+1873,384,Confirm Closing,Pending
+1874,338,Review Commitment,Pending
+1875,492,Review Tax Cert,Complete
+1876,377,Balance With Lender,Pending
+1877,109,Order Payoff,Complete
+1878,464,Confirm Closing,Pending
+1879,194,Balance With Lender,Pending
+1880,481,Review Commitment,Pending
+1881,110,Confirm Closing,Complete
+1882,669,Title Search,Pending
+1883,638,Balance With Lender,Complete
+1884,18,Receive Closing Package,Complete
+1885,405,Receive Closing Package,Complete
+1886,271,Title Search,Pending
+1887,376,Receive Closing Package,Complete
+1888,824,Review Commitment,Complete
+1889,507,Review Commitment,Complete
+1890,338,Review Commitment,Complete
+1891,724,Balance With Lender,Complete
+1892,690,Confirm Closing,Complete
+1893,716,Receive Closing Package,Complete
+1894,188,Title Search,Pending
+1895,966,Receive Closing Package,Pending
+1896,374,Review Tax Cert,Pending
+1897,666,Review Commitment,Complete
+1898,813,Order Payoff,Pending
+1899,494,Confirm Closing,Pending
+1900,164,Receive Closing Package,Pending
+1901,413,Receive Closing Package,Pending
+1902,371,Review Commitment,Complete
+1903,549,Review Survey,Complete
+1904,457,Title Search,Complete
+1905,693,Receive Closing Package,Complete
+1906,94,Review Commitment,Complete
+1907,745,Confirm Closing,Complete
+1908,436,Order Payoff,Complete
+1909,78,Title Search,Complete
+1910,166,Review Survey,Pending
+1911,811,Balance With Lender,Complete
+1912,390,Title Search,Complete
+1913,58,Review Commitment,Complete
+1914,650,Review Survey,Pending
+1915,357,Receive Closing Package,Complete
+1916,50,Title Search,Complete
+1917,110,Review Survey,Complete
+1918,933,Balance With Lender,Pending
+1919,797,Confirm Closing,Pending
+1920,273,Review Commitment,Pending
+1921,898,Title Search,Pending
+1922,477,Confirm Closing,Pending
+1923,372,Balance With Lender,Pending
+1924,140,Review Commitment,Pending
+1925,214,Balance With Lender,Pending
+1926,446,Order Payoff,Complete
+1927,50,Review Commitment,Complete
+1928,179,Receive Closing Package,Pending
+1929,549,Receive Closing Package,Pending
+1930,350,Confirm Closing,Pending
+1931,896,Title Search,Complete
+1932,655,Review Tax Cert,Pending
+1933,832,Confirm Closing,Complete
+1934,963,Confirm Closing,Pending
+1935,268,Receive Closing Package,Pending
+1936,129,Confirm Closing,Complete
+1937,565,Confirm Closing,Pending
+1938,976,Review Commitment,Pending
+1939,306,Review Commitment,Pending
+1940,900,Confirm Closing,Complete
+1941,957,Review Commitment,Pending
+1942,431,Review Commitment,Pending
+1943,102,Receive Closing Package,Complete
+1944,480,Receive Closing Package,Pending
+1945,318,Confirm Closing,Complete
+1946,728,Review Commitment,Pending
+1947,48,Confirm Closing,Pending
+1948,796,Balance With Lender,Complete
+1949,406,Receive Closing Package,Complete
+1950,318,Confirm Closing,Pending
+1951,33,Review Tax Cert,Pending
+1952,489,Review Commitment,Pending
+1953,817,Title Search,Pending
+1954,969,Review Commitment,Pending
+1955,772,Review Commitment,Pending
+1956,370,Balance With Lender,Complete
+1957,773,Title Search,Pending
+1958,125,Review Commitment,Pending
+1959,134,Title Search,Pending
+1960,787,Review Tax Cert,Pending
+1961,416,Review Commitment,Complete
+1962,24,Confirm Closing,Complete
+1963,691,Receive Closing Package,Pending
+1964,802,Review Survey,Pending
+1965,825,Balance With Lender,Pending
+1966,669,Review Commitment,Complete
+1967,502,Balance With Lender,Pending
+1968,636,Receive Closing Package,Pending
+1969,987,Review Tax Cert,Pending
+1970,927,Review Tax Cert,Complete
+1971,898,Review Survey,Complete
+1972,123,Title Search,Pending
+1973,367,Receive Closing Package,Pending
+1974,804,Title Search,Complete
+1975,343,Review Commitment,Complete
+1976,173,Review Survey,Pending
+1977,705,Title Search,Pending
+1978,797,Receive Closing Package,Complete
+1979,68,Title Search,Pending
+1980,81,Review Commitment,Pending
+1981,231,Receive Closing Package,Pending
+1982,521,Title Search,Complete
+1983,249,Review Survey,Complete
+1984,793,Review Commitment,Complete
+1985,269,Review Commitment,Pending
+1986,873,Review Commitment,Complete
+1987,935,Receive Closing Package,Pending
+1988,227,Review Tax Cert,Pending
+1989,122,Review Survey,Pending
+1990,609,Title Search,Pending
+1991,633,Review Tax Cert,Complete
+1992,768,Review Tax Cert,Pending
+1993,175,Review Tax Cert,Pending
+1994,913,Receive Closing Package,Complete
+1995,854,Title Search,Pending
+1996,859,Review Commitment,Pending
+1997,838,Receive Closing Package,Pending
+1998,530,Review Commitment,Pending
+1999,213,Balance With Lender,Pending
+2000,997,Balance With Lender,Complete
+2001,348,Review Commitment,Pending
+2002,202,Review Tax Cert,Complete
+2003,268,Title Search,Complete
+2004,447,Confirm Closing,Complete
+2005,787,Receive Closing Package,Pending
+2006,795,Balance With Lender,Complete
+2007,968,Title Search,Complete
+2008,599,Review Survey,Complete
+2009,253,Title Search,Complete
+2010,909,Review Survey,Complete
+2011,992,Review Commitment,Complete
+2012,503,Order Payoff,Pending
+2013,187,Title Search,Complete
+2014,133,Review Survey,Pending
+2015,680,Confirm Closing,Pending
+2016,243,Review Survey,Pending
+2017,444,Review Commitment,Complete
+2018,456,Balance With Lender,Pending
+2019,124,Receive Closing Package,Complete
+2020,574,Review Commitment,Complete
+2021,931,Review Commitment,Pending
+2022,353,Confirm Closing,Complete
+2023,849,Balance With Lender,Pending
+2024,435,Review Tax Cert,Pending
+2025,96,Review Commitment,Complete
+2026,749,Review Commitment,Pending
+2027,497,Confirm Closing,Pending
+2028,579,Review Commitment,Complete
+2029,937,Review Survey,Complete
+2030,454,Title Search,Pending
+2031,390,Review Commitment,Pending
+2032,427,Review Tax Cert,Complete
+2033,866,Review Commitment,Complete
+2034,223,Balance With Lender,Complete
+2035,18,Order Payoff,Pending
+2036,353,Order Payoff,Pending
+2037,747,Review Commitment,Complete
+2038,640,Review Survey,Complete
+2039,321,Confirm Closing,Complete
+2040,584,Order Payoff,Pending
+2041,698,Title Search,Pending
+2042,321,Balance With Lender,Complete
+2043,173,Title Search,Pending
+2044,160,Order Payoff,Complete
+2045,615,Balance With Lender,Pending
+2046,326,Receive Closing Package,Complete
+2047,792,Review Tax Cert,Complete
+2048,433,Order Payoff,Complete
+2049,252,Review Commitment,Pending
+2050,511,Review Tax Cert,Pending
+2051,953,Review Commitment,Complete
+2052,787,Review Commitment,Pending
+2053,239,Title Search,Complete
+2054,151,Balance With Lender,Complete
+2055,523,Balance With Lender,Complete
+2056,24,Review Survey,Complete
+2057,285,Confirm Closing,Pending
+2058,429,Review Commitment,Pending
+2059,11,Receive Closing Package,Complete
+2060,334,Review Tax Cert,Pending
+2061,373,Review Tax Cert,Pending
+2062,23,Review Tax Cert,Complete
+2063,392,Review Commitment,Pending
+2064,375,Review Commitment,Pending
+2065,960,Order Payoff,Complete
+2066,279,Review Commitment,Pending
+2067,662,Title Search,Pending
+2068,999,Title Search,Complete
+2069,773,Review Commitment,Complete
+2070,796,Review Tax Cert,Pending
+2071,59,Order Payoff,Complete
+2072,929,Confirm Closing,Complete
+2073,369,Review Commitment,Pending
+2074,813,Title Search,Pending
+2075,949,Review Commitment,Pending
+2076,794,Receive Closing Package,Complete
+2077,992,Review Tax Cert,Complete
+2078,914,Review Commitment,Pending
+2079,856,Confirm Closing,Complete
+2080,332,Review Survey,Complete
+2081,768,Order Payoff,Complete
+2082,505,Receive Closing Package,Pending
+2083,875,Title Search,Pending
+2084,341,Confirm Closing,Complete
+2085,864,Review Survey,Complete
+2086,993,Review Tax Cert,Pending
+2087,964,Review Commitment,Pending
+2088,804,Review Commitment,Complete
+2089,329,Balance With Lender,Complete
+2090,779,Title Search,Pending
+2091,726,Review Commitment,Pending
+2092,593,Review Tax Cert,Complete
+2093,257,Balance With Lender,Pending
+2094,46,Confirm Closing,Pending
+2095,453,Confirm Closing,Pending
+2096,476,Review Commitment,Complete
+2097,871,Review Commitment,Complete
+2098,277,Receive Closing Package,Pending
+2099,397,Order Payoff,Pending
+2100,193,Balance With Lender,Pending
+2101,207,Review Commitment,Pending
+2102,194,Review Survey,Pending
+2103,696,Review Commitment,Complete
+2104,48,Confirm Closing,Complete
+2105,385,Balance With Lender,Complete
+2106,624,Order Payoff,Complete
+2107,908,Receive Closing Package,Pending
+2108,234,Balance With Lender,Complete
+2109,526,Review Survey,Complete
+2110,841,Review Tax Cert,Complete
+2111,125,Balance With Lender,Complete
+2112,260,Review Commitment,Pending
+2113,381,Review Commitment,Pending
+2114,304,Review Tax Cert,Pending
+2115,585,Review Commitment,Complete
+2116,985,Order Payoff,Complete
+2117,894,Review Commitment,Complete
+2118,23,Review Survey,Complete
+2119,308,Receive Closing Package,Pending
+2120,386,Receive Closing Package,Complete
+2121,132,Balance With Lender,Complete
+2122,314,Confirm Closing,Pending
+2123,393,Review Commitment,Pending
+2124,227,Balance With Lender,Complete
+2125,66,Review Commitment,Pending
+2126,315,Review Commitment,Complete
+2127,357,Confirm Closing,Pending
+2128,51,Review Tax Cert,Complete
+2129,22,Review Commitment,Pending
+2130,7,Review Commitment,Pending
+2131,571,Review Commitment,Complete
+2132,993,Review Survey,Complete
+2133,830,Balance With Lender,Pending
+2134,828,Order Payoff,Pending
+2135,736,Order Payoff,Pending
+2136,463,Confirm Closing,Pending
+2137,190,Confirm Closing,Complete
+2138,823,Review Tax Cert,Complete
+2139,186,Order Payoff,Pending
+2140,813,Review Tax Cert,Complete
+2141,837,Review Commitment,Complete
+2142,859,Order Payoff,Complete
+2143,650,Confirm Closing,Complete
+2144,474,Confirm Closing,Pending
+2145,223,Balance With Lender,Complete
+2146,706,Review Commitment,Pending
+2147,935,Review Commitment,Complete
+2148,109,Review Tax Cert,Complete
+2149,687,Order Payoff,Complete
+2150,624,Order Payoff,Complete
+2151,277,Confirm Closing,Pending
+2152,691,Review Tax Cert,Pending
+2153,704,Review Commitment,Pending
+2154,558,Review Commitment,Pending
+2155,922,Title Search,Pending
+2156,626,Confirm Closing,Pending
+2157,615,Receive Closing Package,Complete
+2158,886,Order Payoff,Pending
+2159,32,Confirm Closing,Pending
+2160,895,Title Search,Pending
+2161,828,Title Search,Pending
+2162,374,Balance With Lender,Complete
+2163,868,Receive Closing Package,Complete
+2164,41,Confirm Closing,Pending
+2165,281,Review Commitment,Complete
+2166,267,Receive Closing Package,Complete
+2167,25,Title Search,Complete
+2168,119,Order Payoff,Complete
+2169,701,Confirm Closing,Pending
+2170,695,Review Survey,Pending
+2171,837,Review Commitment,Complete
+2172,578,Review Commitment,Complete
+2173,214,Review Tax Cert,Pending
+2174,672,Review Commitment,Pending
+2175,628,Order Payoff,Complete
+2176,759,Review Tax Cert,Complete
+2177,221,Review Tax Cert,Pending
+2178,625,Review Commitment,Pending
+2179,570,Confirm Closing,Pending
+2180,56,Receive Closing Package,Complete
+2181,425,Confirm Closing,Pending
+2182,367,Receive Closing Package,Complete
+2183,217,Review Survey,Pending
+2184,356,Order Payoff,Pending
+2185,614,Review Commitment,Complete
+2186,521,Review Commitment,Pending
+2187,841,Review Commitment,Pending
+2188,26,Confirm Closing,Complete
+2189,870,Balance With Lender,Pending
+2190,872,Receive Closing Package,Pending
+2191,895,Review Survey,Complete
+2192,336,Balance With Lender,Pending
+2193,41,Review Commitment,Pending
+2194,170,Confirm Closing,Complete
+2195,573,Receive Closing Package,Pending
+2196,449,Confirm Closing,Complete
+2197,385,Balance With Lender,Pending
+2198,964,Review Commitment,Complete
+2199,933,Review Commitment,Complete
+2200,81,Order Payoff,Pending
+2201,222,Receive Closing Package,Pending
+2202,546,Balance With Lender,Pending
+2203,191,Review Commitment,Complete
+2204,801,Balance With Lender,Pending
+2205,363,Review Commitment,Complete
+2206,928,Review Commitment,Pending
+2207,619,Balance With Lender,Pending
+2208,87,Balance With Lender,Complete
+2209,676,Order Payoff,Complete
+2210,642,Review Commitment,Complete
+2211,502,Balance With Lender,Pending
+2212,728,Review Tax Cert,Pending
+2213,389,Receive Closing Package,Complete
+2214,912,Review Tax Cert,Pending
+2215,232,Order Payoff,Complete
+2216,582,Review Tax Cert,Pending
+2217,102,Review Commitment,Complete
+2218,751,Title Search,Pending
+2219,142,Review Tax Cert,Complete
+2220,23,Review Commitment,Pending
+2221,123,Confirm Closing,Pending
+2222,110,Order Payoff,Pending
+2223,42,Order Payoff,Complete
+2224,490,Balance With Lender,Complete
+2225,283,Review Commitment,Pending
+2226,923,Receive Closing Package,Pending
+2227,413,Confirm Closing,Pending
+2228,630,Review Commitment,Complete
+2229,954,Receive Closing Package,Complete
+2230,646,Review Commitment,Pending
+2231,707,Balance With Lender,Complete
+2232,793,Review Commitment,Complete
+2233,352,Review Survey,Pending
+2234,82,Balance With Lender,Complete
+2235,920,Review Commitment,Pending
+2236,510,Order Payoff,Complete
+2237,771,Review Tax Cert,Complete
+2238,470,Review Commitment,Pending
+2239,732,Review Commitment,Pending
+2240,257,Review Commitment,Pending
+2241,467,Title Search,Pending
+2242,396,Order Payoff,Pending
+2243,892,Title Search,Pending
+2244,532,Review Commitment,Complete
+2245,249,Receive Closing Package,Pending
+2246,56,Review Survey,Pending
+2247,181,Title Search,Complete
+2248,387,Title Search,Pending
+2249,79,Review Commitment,Pending
+2250,277,Review Tax Cert,Complete
+2251,67,Title Search,Pending
+2252,797,Review Survey,Pending
+2253,225,Review Survey,Pending
+2254,197,Order Payoff,Pending
+2255,970,Review Survey,Complete
+2256,964,Review Survey,Complete
+2257,203,Review Commitment,Complete
+2258,54,Review Commitment,Pending
+2259,694,Title Search,Pending
+2260,777,Review Survey,Pending
+2261,719,Order Payoff,Complete
+2262,669,Review Tax Cert,Complete
+2263,10,Review Survey,Pending
+2264,799,Confirm Closing,Pending
+2265,59,Confirm Closing,Complete
+2266,357,Review Commitment,Complete
+2267,467,Confirm Closing,Complete
+2268,518,Balance With Lender,Complete
+2269,830,Review Tax Cert,Complete
+2270,421,Review Tax Cert,Pending
+2271,654,Title Search,Complete
+2272,474,Confirm Closing,Complete
+2273,781,Order Payoff,Pending
+2274,345,Title Search,Pending
+2275,359,Title Search,Pending
+2276,875,Balance With Lender,Pending
+2277,796,Title Search,Pending
+2278,613,Balance With Lender,Complete
+2279,79,Review Survey,Complete
+2280,587,Title Search,Pending
+2281,58,Review Tax Cert,Complete
+2282,23,Review Tax Cert,Complete
+2283,5,Confirm Closing,Complete
+2284,341,Balance With Lender,Pending
+2285,308,Confirm Closing,Pending
+2286,360,Receive Closing Package,Pending
+2287,363,Review Survey,Pending
+2288,169,Order Payoff,Complete
+2289,651,Order Payoff,Complete
+2290,458,Confirm Closing,Pending
+2291,399,Review Survey,Pending
+2292,242,Confirm Closing,Complete
+2293,918,Review Tax Cert,Complete
+2294,947,Receive Closing Package,Pending
+2295,650,Review Commitment,Complete
+2296,431,Review Commitment,Pending
+2297,743,Review Tax Cert,Pending
+2298,119,Review Survey,Pending
+2299,345,Receive Closing Package,Complete
+2300,164,Order Payoff,Pending
+2301,566,Review Tax Cert,Complete
+2302,930,Review Survey,Pending
+2303,422,Review Commitment,Pending
+2304,622,Balance With Lender,Pending
+2305,560,Review Tax Cert,Complete
+2306,183,Order Payoff,Pending
+2307,200,Review Survey,Complete
+2308,911,Order Payoff,Complete
+2309,422,Balance With Lender,Pending
+2310,406,Review Tax Cert,Pending
+2311,793,Order Payoff,Pending
+2312,687,Review Commitment,Pending
+2313,559,Balance With Lender,Complete
+2314,302,Confirm Closing,Complete
+2315,159,Confirm Closing,Pending
+2316,785,Review Commitment,Pending
+2317,913,Review Commitment,Complete
+2318,930,Title Search,Pending
+2319,682,Order Payoff,Complete
+2320,886,Title Search,Complete
+2321,560,Title Search,Pending
+2322,835,Confirm Closing,Complete
+2323,719,Receive Closing Package,Complete
+2324,585,Title Search,Pending
+2325,476,Confirm Closing,Complete
+2326,575,Review Commitment,Pending
+2327,613,Receive Closing Package,Pending
+2328,25,Receive Closing Package,Pending
+2329,261,Review Commitment,Pending
+2330,189,Review Tax Cert,Complete
+2331,618,Title Search,Complete
+2332,972,Review Commitment,Pending
+2333,666,Review Commitment,Complete
+2334,367,Confirm Closing,Complete
+2335,955,Order Payoff,Complete
+2336,635,Balance With Lender,Pending
+2337,254,Title Search,Pending
+2338,429,Review Commitment,Pending
+2339,332,Confirm Closing,Pending
+2340,580,Review Tax Cert,Pending
+2341,211,Review Tax Cert,Pending
+2342,225,Receive Closing Package,Complete
+2343,764,Title Search,Pending
+2344,96,Order Payoff,Pending
+2345,445,Order Payoff,Complete
+2346,205,Receive Closing Package,Pending
+2347,346,Review Commitment,Pending
+2348,305,Title Search,Complete
+2349,268,Order Payoff,Pending
+2350,425,Review Commitment,Complete
+2351,358,Review Commitment,Complete
+2352,430,Review Tax Cert,Complete
+2353,919,Review Tax Cert,Complete
+2354,257,Review Survey,Complete
+2355,360,Review Survey,Pending
+2356,300,Review Tax Cert,Complete
+2357,531,Receive Closing Package,Complete
+2358,888,Balance With Lender,Complete
+2359,715,Balance With Lender,Pending
+2360,134,Review Survey,Complete
+2361,471,Balance With Lender,Pending
+2362,596,Confirm Closing,Complete
+2363,764,Review Tax Cert,Complete
+2364,979,Review Commitment,Complete
+2365,77,Review Commitment,Complete
+2366,308,Title Search,Pending
+2367,273,Review Survey,Complete
+2368,214,Review Commitment,Complete
+2369,345,Balance With Lender,Complete
+2370,804,Review Commitment,Pending
+2371,585,Review Tax Cert,Complete
+2372,846,Review Survey,Complete
+2373,315,Receive Closing Package,Complete
+2374,705,Receive Closing Package,Complete
+2375,26,Title Search,Complete
+2376,289,Order Payoff,Pending
+2377,618,Title Search,Complete
+2378,831,Review Commitment,Complete
+2379,710,Balance With Lender,Pending
+2380,352,Order Payoff,Pending
+2381,595,Review Tax Cert,Complete
+2382,655,Confirm Closing,Pending
+2383,927,Review Tax Cert,Pending
+2384,778,Confirm Closing,Complete
+2385,96,Confirm Closing,Complete
+2386,418,Receive Closing Package,Pending
+2387,654,Review Commitment,Pending
+2388,253,Review Tax Cert,Pending
+2389,434,Review Commitment,Complete
+2390,616,Order Payoff,Complete
+2391,584,Review Commitment,Complete
+2392,634,Balance With Lender,Pending
+2393,135,Review Commitment,Pending
+2394,547,Balance With Lender,Pending
+2395,876,Order Payoff,Complete
+2396,112,Balance With Lender,Pending
+2397,375,Confirm Closing,Complete
+2398,938,Title Search,Pending
+2399,998,Review Commitment,Pending
+2400,89,Review Commitment,Complete
+2401,388,Order Payoff,Complete
+2402,605,Confirm Closing,Pending
+2403,862,Review Survey,Pending
+2404,796,Review Survey,Complete
+2405,235,Balance With Lender,Pending
+2406,300,Balance With Lender,Complete
+2407,358,Review Survey,Pending
+2408,52,Review Commitment,Pending
+2409,966,Receive Closing Package,Pending
+2410,606,Receive Closing Package,Pending
+2411,978,Confirm Closing,Complete
+2412,778,Review Tax Cert,Pending
+2413,396,Review Survey,Complete
+2414,25,Confirm Closing,Complete
+2415,958,Order Payoff,Pending
+2416,703,Balance With Lender,Complete
+2417,879,Confirm Closing,Pending
+2418,940,Review Tax Cert,Pending
+2419,753,Order Payoff,Complete
+2420,796,Receive Closing Package,Pending
+2421,144,Confirm Closing,Pending
+2422,280,Title Search,Complete
+2423,598,Balance With Lender,Complete
+2424,103,Review Commitment,Complete
+2425,836,Receive Closing Package,Pending
+2426,9,Review Commitment,Pending
+2427,859,Confirm Closing,Pending
+2428,351,Title Search,Complete
+2429,405,Order Payoff,Pending
+2430,250,Confirm Closing,Pending
+2431,413,Review Commitment,Pending
+2432,323,Review Tax Cert,Complete
+2433,292,Receive Closing Package,Complete
+2434,891,Receive Closing Package,Complete
+2435,483,Review Commitment,Pending
+2436,3,Receive Closing Package,Pending
+2437,573,Review Commitment,Pending
+2438,238,Review Commitment,Complete
+2439,463,Review Commitment,Complete
+2440,170,Balance With Lender,Pending
+2441,740,Title Search,Pending
+2442,376,Confirm Closing,Pending
+2443,955,Confirm Closing,Pending
+2444,698,Balance With Lender,Pending
+2445,775,Confirm Closing,Pending
+2446,896,Review Commitment,Complete
+2447,378,Review Commitment,Complete
+2448,875,Confirm Closing,Pending
+2449,15,Review Commitment,Pending
+2450,684,Review Survey,Pending
+2451,754,Review Commitment,Pending
+2452,350,Review Survey,Complete
+2453,522,Review Survey,Complete
+2454,422,Review Survey,Pending
+2455,21,Order Payoff,Complete
+2456,306,Balance With Lender,Complete
+2457,311,Title Search,Complete
+2458,678,Review Commitment,Pending
+2459,998,Title Search,Complete
+2460,197,Balance With Lender,Complete
+2461,373,Review Survey,Pending
+2462,354,Review Commitment,Complete
+2463,499,Balance With Lender,Pending
+2464,705,Balance With Lender,Pending
+2465,105,Confirm Closing,Pending
+2466,320,Order Payoff,Pending
+2467,585,Review Commitment,Complete
+2468,62,Receive Closing Package,Pending
+2469,319,Order Payoff,Pending
+2470,604,Review Commitment,Pending
+2471,494,Review Tax Cert,Complete
+2472,764,Balance With Lender,Complete
+2473,803,Confirm Closing,Pending
+2474,860,Title Search,Complete
+2475,972,Balance With Lender,Complete
+2476,355,Order Payoff,Pending
+2477,193,Confirm Closing,Complete
+2478,83,Order Payoff,Pending
+2479,756,Review Commitment,Pending
+2480,334,Review Commitment,Complete
+2481,22,Review Commitment,Pending
+2482,421,Review Commitment,Pending
+2483,160,Review Commitment,Complete
+2484,937,Review Commitment,Pending
+2485,637,Balance With Lender,Pending
+2486,911,Review Tax Cert,Pending
+2487,464,Balance With Lender,Complete
+2488,509,Review Survey,Complete
+2489,641,Review Commitment,Complete
+2490,618,Order Payoff,Complete
+2491,99,Balance With Lender,Complete
+2492,568,Review Tax Cert,Pending
+2493,169,Review Commitment,Complete
+2494,100,Balance With Lender,Pending
+2495,965,Review Tax Cert,Pending
+2496,820,Balance With Lender,Complete
+2497,89,Confirm Closing,Pending
+2498,253,Receive Closing Package,Pending
+2499,212,Review Survey,Pending
+2500,205,Receive Closing Package,Complete
+2501,131,Review Survey,Complete
+2502,718,Review Survey,Pending
+2503,313,Review Tax Cert,Complete
+2504,153,Review Survey,Pending
+2505,406,Balance With Lender,Pending
+2506,728,Review Commitment,Pending
+2507,892,Review Commitment,Pending
+2508,466,Balance With Lender,Complete
+2509,384,Title Search,Pending
+2510,7,Title Search,Complete
+2511,502,Order Payoff,Pending
+2512,382,Title Search,Pending
+2513,342,Review Commitment,Pending
+2514,210,Review Tax Cert,Complete
+2515,84,Receive Closing Package,Complete
+2516,73,Balance With Lender,Pending
+2517,919,Balance With Lender,Complete
+2518,270,Order Payoff,Pending
+2519,878,Review Commitment,Pending
+2520,568,Review Commitment,Complete
+2521,312,Review Survey,Pending
+2522,370,Title Search,Pending
+2523,683,Review Tax Cert,Pending
+2524,235,Review Commitment,Complete
+2525,940,Review Commitment,Pending
+2526,871,Review Tax Cert,Pending
+2527,435,Review Survey,Complete
+2528,602,Balance With Lender,Complete
+2529,845,Confirm Closing,Complete
+2530,6,Title Search,Pending
+2531,454,Title Search,Complete
+2532,543,Confirm Closing,Complete
+2533,372,Review Commitment,Complete
+2534,835,Confirm Closing,Pending
+2535,809,Receive Closing Package,Pending
+2536,729,Confirm Closing,Complete
+2537,215,Receive Closing Package,Pending
+2538,363,Title Search,Pending
+2539,786,Receive Closing Package,Pending
+2540,438,Receive Closing Package,Complete
+2541,790,Balance With Lender,Complete
+2542,512,Receive Closing Package,Complete
+2543,889,Review Tax Cert,Pending
+2544,39,Review Commitment,Complete
+2545,64,Receive Closing Package,Complete
+2546,867,Order Payoff,Complete
+2547,892,Review Tax Cert,Complete
+2548,962,Review Commitment,Complete
+2549,209,Review Commitment,Complete
+2550,883,Review Commitment,Complete
+2551,574,Review Commitment,Complete
+2552,128,Confirm Closing,Complete
+2553,540,Review Commitment,Complete
+2554,568,Confirm Closing,Pending
+2555,137,Review Survey,Complete
+2556,159,Review Commitment,Pending
+2557,917,Receive Closing Package,Complete
+2558,207,Balance With Lender,Complete
+2559,638,Title Search,Pending
+2560,340,Review Commitment,Pending
+2561,598,Review Survey,Complete
+2562,959,Confirm Closing,Complete
+2563,741,Review Survey,Pending
+2564,761,Receive Closing Package,Pending
+2565,638,Title Search,Complete
+2566,819,Title Search,Pending
+2567,989,Balance With Lender,Complete
+2568,897,Confirm Closing,Complete
+2569,187,Receive Closing Package,Pending
+2570,857,Confirm Closing,Complete
+2571,369,Confirm Closing,Complete
+2572,57,Balance With Lender,Complete
+2573,678,Receive Closing Package,Pending
+2574,49,Review Tax Cert,Complete
+2575,651,Title Search,Complete
+2576,459,Review Tax Cert,Pending
+2577,31,Confirm Closing,Pending
+2578,491,Title Search,Complete
+2579,702,Review Tax Cert,Complete
+2580,100,Receive Closing Package,Pending
+2581,316,Order Payoff,Complete
+2582,523,Order Payoff,Complete
+2583,604,Title Search,Pending
+2584,207,Review Commitment,Complete
+2585,720,Review Commitment,Pending
+2586,201,Confirm Closing,Pending
+2587,253,Review Survey,Complete
+2588,239,Balance With Lender,Pending
+2589,207,Review Survey,Pending
+2590,527,Receive Closing Package,Pending
+2591,184,Review Commitment,Pending
+2592,685,Review Commitment,Pending
+2593,34,Review Survey,Pending
+2594,184,Review Commitment,Pending
+2595,285,Review Commitment,Pending
+2596,140,Receive Closing Package,Complete
+2597,312,Review Survey,Pending
+2598,883,Order Payoff,Complete
+2599,452,Review Commitment,Complete
+2600,465,Receive Closing Package,Pending
+2601,687,Review Survey,Pending
+2602,673,Receive Closing Package,Pending
+2603,371,Order Payoff,Complete
+2604,512,Order Payoff,Pending
+2605,10,Order Payoff,Complete
+2606,891,Balance With Lender,Pending
+2607,873,Review Tax Cert,Complete
+2608,286,Confirm Closing,Complete
+2609,725,Balance With Lender,Pending
+2610,348,Review Commitment,Complete
+2611,778,Title Search,Pending
+2612,279,Review Commitment,Complete
+2613,193,Review Survey,Complete
+2614,562,Receive Closing Package,Pending
+2615,524,Review Commitment,Pending
+2616,856,Receive Closing Package,Complete
+2617,192,Confirm Closing,Pending
+2618,794,Receive Closing Package,Pending
+2619,813,Title Search,Complete
+2620,999,Title Search,Pending
+2621,568,Title Search,Pending
+2622,692,Receive Closing Package,Pending
+2623,815,Review Survey,Pending
+2624,256,Review Tax Cert,Complete
+2625,642,Confirm Closing,Pending
+2626,216,Order Payoff,Pending
+2627,762,Review Survey,Complete
+2628,602,Order Payoff,Pending
+2629,340,Title Search,Pending
+2630,73,Review Tax Cert,Pending
+2631,462,Review Survey,Pending
+2632,354,Review Survey,Pending
+2633,117,Review Survey,Pending
+2634,845,Balance With Lender,Complete
+2635,969,Balance With Lender,Pending
+2636,83,Review Tax Cert,Complete
+2637,423,Review Commitment,Pending
+2638,622,Review Tax Cert,Pending
+2639,98,Receive Closing Package,Pending
+2640,869,Balance With Lender,Pending
+2641,890,Review Commitment,Complete
+2642,264,Confirm Closing,Pending
+2643,958,Review Survey,Complete
+2644,845,Review Commitment,Complete
+2645,555,Review Survey,Pending
+2646,835,Review Tax Cert,Pending
+2647,287,Balance With Lender,Complete
+2648,924,Receive Closing Package,Pending
+2649,925,Review Commitment,Complete
+2650,561,Title Search,Pending
+2651,278,Order Payoff,Complete
+2652,226,Confirm Closing,Pending
+2653,642,Confirm Closing,Pending
+2654,773,Review Commitment,Complete
+2655,778,Review Commitment,Pending
+2656,452,Review Commitment,Complete
+2657,989,Order Payoff,Complete
+2658,454,Title Search,Pending
+2659,16,Order Payoff,Complete
+2660,904,Balance With Lender,Pending
+2661,631,Order Payoff,Complete
+2662,841,Confirm Closing,Complete
+2663,357,Order Payoff,Pending
+2664,706,Title Search,Complete
+2665,258,Receive Closing Package,Complete
+2666,135,Receive Closing Package,Pending
+2667,696,Confirm Closing,Pending
+2668,815,Review Commitment,Pending
+2669,991,Review Commitment,Pending
+2670,142,Order Payoff,Pending
+2671,756,Confirm Closing,Complete
+2672,290,Confirm Closing,Complete
+2673,331,Title Search,Pending
+2674,546,Review Survey,Pending
+2675,442,Order Payoff,Pending
+2676,911,Review Survey,Complete
+2677,354,Title Search,Pending
+2678,252,Receive Closing Package,Complete
+2679,664,Review Survey,Complete
+2680,511,Review Commitment,Complete
+2681,657,Review Survey,Complete
+2682,207,Balance With Lender,Complete
+2683,487,Balance With Lender,Complete
+2684,267,Review Commitment,Pending
+2685,436,Review Tax Cert,Complete
+2686,43,Review Commitment,Pending
+2687,936,Review Commitment,Complete
+2688,585,Order Payoff,Pending
+2689,361,Review Commitment,Pending
+2690,555,Review Tax Cert,Complete
+2691,604,Review Tax Cert,Pending
+2692,17,Receive Closing Package,Complete
+2693,682,Title Search,Pending
+2694,819,Receive Closing Package,Complete
+2695,876,Review Survey,Complete
+2696,238,Confirm Closing,Pending
+2697,504,Balance With Lender,Complete
+2698,942,Receive Closing Package,Complete
+2699,520,Receive Closing Package,Pending
+2700,695,Review Commitment,Complete
+2701,245,Title Search,Complete
+2702,790,Receive Closing Package,Complete
+2703,632,Review Commitment,Complete
+2704,715,Confirm Closing,Complete
+2705,116,Review Commitment,Complete
+2706,991,Balance With Lender,Pending
+2707,775,Receive Closing Package,Pending
+2708,897,Confirm Closing,Pending
+2709,512,Review Commitment,Complete
+2710,630,Confirm Closing,Complete
+2711,564,Review Survey,Pending
+2712,36,Receive Closing Package,Complete
+2713,155,Review Commitment,Complete
+2714,849,Review Commitment,Pending
+2715,535,Title Search,Complete
+2716,728,Review Commitment,Complete
+2717,495,Balance With Lender,Complete
+2718,27,Confirm Closing,Pending
+2719,904,Review Commitment,Pending
+2720,155,Order Payoff,Complete
+2721,490,Receive Closing Package,Pending
+2722,903,Review Commitment,Complete
+2723,859,Review Commitment,Complete
+2724,534,Receive Closing Package,Complete
+2725,214,Review Tax Cert,Pending
+2726,97,Review Tax Cert,Complete
+2727,296,Title Search,Complete
+2728,494,Balance With Lender,Pending
+2729,827,Review Tax Cert,Pending
+2730,263,Review Commitment,Pending
+2731,760,Review Tax Cert,Pending
+2732,590,Review Survey,Pending
+2733,653,Review Tax Cert,Complete
+2734,207,Review Tax Cert,Pending
+2735,229,Balance With Lender,Complete
+2736,593,Order Payoff,Complete
+2737,507,Review Commitment,Complete
+2738,948,Balance With Lender,Complete
+2739,880,Order Payoff,Pending
+2740,297,Review Survey,Pending
+2741,449,Review Survey,Complete
+2742,124,Review Commitment,Complete
+2743,302,Review Tax Cert,Pending
+2744,82,Title Search,Complete
+2745,220,Review Tax Cert,Complete
+2746,231,Review Tax Cert,Complete
+2747,621,Review Commitment,Pending
+2748,843,Title Search,Complete
+2749,153,Balance With Lender,Complete
+2750,72,Review Survey,Pending
+2751,557,Title Search,Complete
+2752,140,Balance With Lender,Complete
+2753,565,Review Survey,Pending
+2754,136,Title Search,Complete
+2755,12,Review Commitment,Pending
+2756,601,Review Survey,Complete
+2757,390,Review Commitment,Pending
+2758,998,Title Search,Complete
+2759,478,Review Commitment,Pending
+2760,388,Confirm Closing,Pending
+2761,62,Review Survey,Complete
+2762,739,Order Payoff,Complete
+2763,716,Receive Closing Package,Pending
+2764,482,Title Search,Complete
+2765,947,Order Payoff,Complete
+2766,773,Title Search,Pending
+2767,38,Receive Closing Package,Complete
+2768,171,Receive Closing Package,Pending
+2769,985,Receive Closing Package,Complete
+2770,336,Review Tax Cert,Pending
+2771,316,Review Commitment,Pending
+2772,977,Receive Closing Package,Pending
+2773,457,Order Payoff,Complete
+2774,595,Balance With Lender,Pending
+2775,201,Review Tax Cert,Complete
+2776,510,Confirm Closing,Complete
+2777,729,Confirm Closing,Complete
+2778,715,Review Tax Cert,Complete
+2779,513,Title Search,Complete
+2780,378,Order Payoff,Complete
+2781,235,Receive Closing Package,Pending
+2782,485,Order Payoff,Pending
+2783,566,Confirm Closing,Complete
+2784,879,Review Tax Cert,Pending
+2785,431,Review Survey,Complete
+2786,368,Confirm Closing,Complete
+2787,26,Review Survey,Pending
+2788,419,Review Tax Cert,Pending
+2789,416,Receive Closing Package,Complete
+2790,412,Title Search,Complete
+2791,423,Review Tax Cert,Complete
+2792,291,Order Payoff,Complete
+2793,203,Review Commitment,Pending
+2794,143,Receive Closing Package,Pending
+2795,657,Review Survey,Pending
+2796,108,Title Search,Pending
+2797,11,Review Commitment,Complete
+2798,912,Receive Closing Package,Pending
+2799,95,Review Commitment,Complete
+2800,903,Order Payoff,Pending
+2801,552,Order Payoff,Pending
+2802,898,Review Commitment,Pending
+2803,787,Review Commitment,Pending
+2804,358,Confirm Closing,Pending
+2805,838,Review Commitment,Complete
+2806,177,Confirm Closing,Complete
+2807,839,Confirm Closing,Pending
+2808,355,Review Commitment,Pending
+2809,843,Balance With Lender,Pending
+2810,809,Title Search,Complete
+2811,879,Confirm Closing,Pending
+2812,833,Review Survey,Pending
+2813,674,Title Search,Complete
+2814,991,Review Survey,Complete
+2815,692,Order Payoff,Pending
+2816,424,Confirm Closing,Complete
+2817,555,Order Payoff,Pending
+2818,556,Review Survey,Pending
+2819,632,Order Payoff,Complete
+2820,625,Order Payoff,Complete
+2821,348,Title Search,Complete
+2822,221,Receive Closing Package,Pending
+2823,621,Balance With Lender,Complete
+2824,485,Review Commitment,Pending
+2825,506,Review Tax Cert,Complete
+2826,763,Review Tax Cert,Complete
+2827,592,Confirm Closing,Complete
+2828,202,Review Commitment,Pending
+2829,446,Review Commitment,Complete
+2830,363,Review Commitment,Complete
+2831,624,Receive Closing Package,Pending
+2832,154,Review Commitment,Pending
+2833,584,Title Search,Complete
+2834,227,Receive Closing Package,Complete
+2835,632,Balance With Lender,Pending
+2836,297,Receive Closing Package,Complete
+2837,484,Review Commitment,Complete
+2838,602,Review Survey,Pending
+2839,206,Balance With Lender,Complete
+2840,816,Confirm Closing,Complete
+2841,564,Review Survey,Pending
+2842,899,Review Commitment,Pending
+2843,882,Review Tax Cert,Complete
+2844,775,Order Payoff,Pending
+2845,921,Review Commitment,Pending
+2846,720,Review Commitment,Pending
+2847,512,Review Commitment,Complete
+2848,261,Confirm Closing,Pending
+2849,293,Confirm Closing,Pending
+2850,526,Balance With Lender,Complete
+2851,3,Review Commitment,Complete
+2852,525,Review Tax Cert,Complete
+2853,496,Receive Closing Package,Complete
+2854,669,Review Tax Cert,Pending
+2855,569,Balance With Lender,Pending
+2856,937,Receive Closing Package,Pending
+2857,685,Title Search,Complete
+2858,115,Balance With Lender,Complete
+2859,555,Title Search,Complete
+2860,583,Review Tax Cert,Pending
+2861,101,Balance With Lender,Pending
+2862,500,Confirm Closing,Complete
+2863,274,Review Commitment,Complete
+2864,455,Receive Closing Package,Pending
+2865,418,Review Tax Cert,Complete
+2866,543,Receive Closing Package,Complete
+2867,557,Title Search,Pending
+2868,378,Review Commitment,Pending
+2869,219,Review Commitment,Pending
+2870,950,Balance With Lender,Pending
+2871,982,Review Tax Cert,Pending
+2872,484,Title Search,Complete
+2873,452,Title Search,Complete
+2874,136,Review Commitment,Complete
+2875,181,Title Search,Pending
+2876,286,Review Tax Cert,Complete
+2877,260,Review Commitment,Pending
+2878,265,Review Commitment,Pending
+2879,468,Title Search,Pending
+2880,722,Review Tax Cert,Pending
+2881,134,Receive Closing Package,Pending
+2882,687,Review Survey,Complete
+2883,455,Title Search,Pending
+2884,396,Balance With Lender,Pending
+2885,611,Review Survey,Complete
+2886,807,Review Commitment,Complete
+2887,546,Review Commitment,Complete
+2888,606,Balance With Lender,Complete
+2889,227,Order Payoff,Pending
+2890,210,Order Payoff,Pending
+2891,460,Review Commitment,Complete
+2892,951,Review Survey,Complete
+2893,552,Review Survey,Pending
+2894,809,Review Commitment,Complete
+2895,648,Review Commitment,Pending
+2896,152,Confirm Closing,Pending
+2897,992,Receive Closing Package,Complete
+2898,558,Receive Closing Package,Pending
+2899,561,Order Payoff,Complete
+2900,994,Review Survey,Pending
+2901,292,Review Commitment,Complete
+2902,609,Title Search,Pending
+2903,833,Confirm Closing,Pending
+2904,712,Title Search,Pending
+2905,659,Confirm Closing,Pending
+2906,152,Order Payoff,Complete
+2907,886,Receive Closing Package,Pending
+2908,848,Title Search,Pending
+2909,116,Review Commitment,Pending
+2910,241,Review Survey,Complete
+2911,751,Review Tax Cert,Pending
+2912,770,Review Tax Cert,Complete
+2913,352,Review Tax Cert,Pending
+2914,428,Review Commitment,Complete
+2915,292,Confirm Closing,Pending
+2916,116,Review Commitment,Pending
+2917,368,Confirm Closing,Pending
+2918,679,Balance With Lender,Complete
+2919,379,Review Survey,Complete
+2920,765,Receive Closing Package,Complete
+2921,642,Order Payoff,Pending
+2922,149,Confirm Closing,Pending
+2923,156,Review Survey,Pending
+2924,99,Review Commitment,Complete
+2925,724,Receive Closing Package,Pending
+2926,584,Balance With Lender,Complete
+2927,868,Title Search,Pending
+2928,477,Review Commitment,Pending
+2929,808,Review Commitment,Pending
+2930,673,Review Survey,Complete
+2931,604,Order Payoff,Complete
+2932,438,Review Tax Cert,Pending
+2933,614,Review Tax Cert,Complete
+2934,943,Confirm Closing,Pending
+2935,253,Balance With Lender,Complete
+2936,997,Confirm Closing,Pending
+2937,550,Title Search,Pending
+2938,558,Balance With Lender,Pending
+2939,567,Review Survey,Pending
+2940,687,Review Survey,Complete
+2941,200,Review Commitment,Pending
+2942,436,Balance With Lender,Pending
+2943,772,Title Search,Pending
+2944,955,Title Search,Pending
+2945,599,Confirm Closing,Complete
+2946,137,Title Search,Complete
+2947,298,Review Tax Cert,Complete
+2948,51,Receive Closing Package,Complete
+2949,792,Receive Closing Package,Complete
+2950,26,Receive Closing Package,Pending
+2951,840,Receive Closing Package,Pending
+2952,841,Review Tax Cert,Complete
+2953,578,Review Commitment,Pending
+2954,81,Balance With Lender,Pending
+2955,669,Review Commitment,Complete
+2956,258,Confirm Closing,Pending
+2957,900,Review Commitment,Pending
+2958,464,Review Survey,Pending
+2959,788,Confirm Closing,Complete
+2960,348,Review Commitment,Complete
+2961,774,Confirm Closing,Complete
+2962,888,Review Commitment,Complete
+2963,367,Review Commitment,Complete
+2964,823,Review Survey,Pending
+2965,621,Order Payoff,Pending
+2966,461,Review Survey,Complete
+2967,419,Receive Closing Package,Complete
+2968,951,Order Payoff,Pending
+2969,637,Title Search,Complete
+2970,8,Order Payoff,Pending
+2971,915,Receive Closing Package,Pending
+2972,432,Review Commitment,Complete
+2973,846,Confirm Closing,Pending
+2974,92,Title Search,Complete
+2975,751,Review Survey,Complete
+2976,294,Review Tax Cert,Complete
+2977,840,Title Search,Pending
+2978,773,Balance With Lender,Pending
+2979,503,Review Survey,Complete
+2980,583,Title Search,Pending
+2981,95,Review Tax Cert,Pending
+2982,966,Confirm Closing,Complete
+2983,491,Receive Closing Package,Complete
+2984,413,Receive Closing Package,Pending
+2985,526,Review Tax Cert,Pending
+2986,216,Order Payoff,Complete
+2987,619,Receive Closing Package,Pending
+2988,764,Order Payoff,Complete
+2989,223,Receive Closing Package,Complete
+2990,838,Balance With Lender,Pending
+2991,367,Review Tax Cert,Pending
+2992,944,Balance With Lender,Complete
+2993,957,Review Commitment,Pending
+2994,160,Review Tax Cert,Complete
+2995,191,Order Payoff,Complete
+2996,988,Review Survey,Complete
+2997,753,Balance With Lender,Pending
+2998,417,Title Search,Pending
+2999,260,Title Search,Pending
+3000,405,Review Survey,Pending
