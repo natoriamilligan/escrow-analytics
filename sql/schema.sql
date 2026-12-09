@@ -80,6 +80,7 @@ CREATE TABLE issues (
     issue_id INTEGER PRIMARY KEY,
     transaction_id INTEGER,
     issue_type VARCHAR(50),
+    severity VARCHAR(50),
     date_reported DATE,
     resolved_date DATE,
 
