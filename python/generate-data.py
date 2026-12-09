@@ -210,3 +210,16 @@ for i in range(1, NUM_ISSUES + 1):
 
 
 issues_df = pd.DataFrame(issues)
+
+# Export CSV Files
+
+buyers_df.to_csv("../data/buyers.csv", index=False)
+sellers_df.to_csv("../data/sellers.csv", index=False)
+escrow_officers_df.to_csv("../data/escrow_officers.csv", index=False)
+lenders_df.to_csv("../data/lenders.csv", index=False)
+agents_df.to_csv("../data/agents.csv", index=False)
+transactions_df.to_csv("../data/transactions.csv", index=False)
+tasks_df.to_csv("../data/tasks.csv", index=False)
+issues_df.to_csv("../data/issues.csv", index=False)
+
+print("Escrow dataset generated successfully!")
