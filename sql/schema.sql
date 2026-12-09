@@ -69,8 +69,7 @@ CREATE TABLE tasks (
     task_id INTEGER PRIMARY KEY,
     transaction_id INTEGER,
     task_type VARCHAR(50),
-    creation_date DATE,
-    completion_date DATE,
+    status VARCHAR(20),
 
     CONSTRAINT fk_transaction_id
         FOREIGN KEY (transaction_id)
