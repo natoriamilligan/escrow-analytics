@@ -10,7 +10,7 @@ CREATE TABLE sellers (
 
 CREATE TABLE escrow_officers (
     escrow_officer_id INTEGER PRIMARY KEY,
-    name VARCHAR(100)
+    name VARCHAR(100),
     branch VARCHAR(25)
 );
 
@@ -32,7 +32,7 @@ CREATE TABLE transactions (
     seller_agent_id INTEGER,
     lender_id INTEGER,
     escrow_officer_id INTEGER,
-    transaction_type VARCHAR(50)
+    transaction_type VARCHAR(50),
     sales_price INTEGER,
     loan_amount INTEGER,
     transaction_fee INTEGER,
@@ -70,7 +70,7 @@ CREATE TABLE tasks (
     transaction_id INTEGER,
     task_type VARCHAR(50),
     creation_date DATE,
-    completion_date DATE
+    completion_date DATE,
 
     CONSTRAINT fk_transaction_id
         FOREIGN KEY (transaction_id)
@@ -82,7 +82,7 @@ CREATE TABLE issues (
     transaction_id INTEGER,
     issue_type VARCHAR(50),
     date_reported DATE,
-    resolved_date DATE
+    resolved_date DATE,
 
     CONSTRAINT fk_transaction_id
         FOREIGN KEY (transaction_id)
