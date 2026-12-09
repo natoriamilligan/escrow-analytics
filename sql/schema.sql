@@ -1,28 +1,28 @@
 CREATE TABLE buyers (
     buyer_id INTEGER PRIMARY KEY,
     name VARCHAR(100)
-)
+);
 
-    CREATE TABLE sellers (
+CREATE TABLE sellers (
     seller_id INTEGER PRIMARY KEY,
     name VARCHAR(100)
-)
+);
 
 CREATE TABLE escrow_officers (
     escrow_officer_id INTEGER PRIMARY KEY,
     name VARCHAR(100)
     branch VARCHAR(25)
-)
+);
 
 CREATE TABLE lenders (
     lender_id INTEGER PRIMARY KEY,
     name VARCHAR(100)
-)
+);
 
 CREATE TABLE agents (
     agent_id INTEGER PRIMARY KEY,
     name VARCHAR(100)
-)
+);
 
 CREATE TABLE transactions (
     transaction_id INTEGER PRIMARY KEY,
@@ -63,7 +63,7 @@ CREATE TABLE transactions (
     CONSTRAINT fk_escrow_officer
         FOREIGN KEY (escrow_officer_id)
         REFERENCES escrow_officers(escrow_officer_id)
-)
+);
 
 CREATE TABLE tasks (
     task_id INTEGER PRIMARY KEY,
@@ -75,7 +75,7 @@ CREATE TABLE tasks (
     CONSTRAINT fk_transaction_id
         FOREIGN KEY (transaction_id)
         REFERENCES transactions(transaction_id)
-)
+);
 
 CREATE TABLE issues (
     issue_id INTEGER PRIMARY KEY,
@@ -87,4 +87,4 @@ CREATE TABLE issues (
     CONSTRAINT fk_transaction_id
         FOREIGN KEY (transaction_id)
         REFERENCES transactions(transaction_id)
-)
+);
