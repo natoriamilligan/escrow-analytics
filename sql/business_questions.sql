@@ -31,3 +31,19 @@ SELECT transactions.escrow_officer_id, escrow_officers.escrow_officer_name, (COU
     ON escrow_officers.escrow_officer_id = transactions.escrow_officer_id
 GROUP BY transactions.escrow_officer_id, escrow_officers.escrow_officer_name
 ORDER BY issue_rate DESC;
+
+-- How does performance vary by branch?
+
+SELECT COUNT(transaction_id), branch FROM transactions
+  JOIN escrow_officers
+    ON escrow_officers.escrow_officer_id = transactions.escrow_officer_id
+GROUP BY branch;
+
+-- Which escrow officers handles the most volume?
+
+SELECT COUNT(*), escrow_officers.escrow_officer_name FROM transactions
+  JOIN escrow_officers
+    ON escrow_officers.escrow_officer_id = transactions.escrow_officer_id
+GROUP BY escrow_officer_name
+ORDER BY count DESC
+LIMIT 5;
