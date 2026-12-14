@@ -29,4 +29,5 @@ SELECT transactions.escrow_officer_id, escrow_officers.escrow_officer_name, (COU
     ON transactions_with_issues.transaction_id = transactions.transaction_id
   LEFT JOIN escrow_officers
     ON escrow_officers.escrow_officer_id = transactions.escrow_officer_id
-GROUP BY transactions.escrow_officer_id, escrow_officers.escrow_officer_name;
+GROUP BY transactions.escrow_officer_id, escrow_officers.escrow_officer_name
+ORDER BY issue_rate DESC;
