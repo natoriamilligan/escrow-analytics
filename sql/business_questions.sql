@@ -47,3 +47,14 @@ SELECT COUNT(*), escrow_officers.escrow_officer_name FROM transactions
 GROUP BY escrow_officer_name
 ORDER BY count DESC
 LIMIT 5;
+
+-- How quickly are issues being resolved?
+
+SELECT AVG(resolved_date - date_reported) FROM issues;
+
+-- Which branch generates the most revenue?
+
+SELECT SUM(transaction_fee), branch FROM transactions
+  JOIN escrow_officers
+    ON escrow_officers.escrow_officer_id = transactions.escrow_officer_id
+GROUP BY branch;
