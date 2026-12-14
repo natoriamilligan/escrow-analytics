@@ -21,11 +21,12 @@ LIMIT 1;
 -- Which escrow officers have the highest issue rates after controlling for transaction volume? 
 
 WITH transactions_with_issues AS (
-  SELECT transaction_id FROM issues
-  GROUP BY transaction_id
+  SELECT DISTINCT transaction_id FROM issues
 )
 
-SELECT escrow_officer, COUNT(transactions_with_issues.transaction_id) / COUNT(transactions.transaction_id) FROM transactions_with_issues
-  JOIN transactions
+SELECT escrow_officer_id, escrow_officers.name, COUNT(transactions_with_issues.transaction_id)::numeric / COUNT(transactions.transaction_id) FROM transactions
+  LEFT JOIN transactions_with_issues
     ON transactions_with_issues.transaction_id = transactions.transaction_id
+  LEFT JOIN escrow_officers
+    ON escrow_officers.escrow_officer_id = transactions.escrow_officer_id
 GROUP BY escrow_officer;
